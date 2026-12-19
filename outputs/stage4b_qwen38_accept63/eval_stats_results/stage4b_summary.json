@@ -1,0 +1,1200 @@
+{
+  "schema_version": "stage4b_qwen38_accept63_eval_v1",
+  "generated_at_utc": "2026-12-19T15:05:22+00:00",
+  "model": "Qwen3.8-27B",
+  "design": "Option B pure v2=ACCEPT (n=63, no v2=REJECT decoys)",
+  "unidentifiable_metrics_excluded": [
+    "FPR",
+    "FNR",
+    "recall",
+    "specificity",
+    "accuracy"
+  ],
+  "scipy_cross_check_enabled": true,
+  "input_sha256": {
+    "s1_raw": "3e05539851484dd8f5c6adbafe6663da8f33ae27b955e6bce163ec0c705bcc8f",
+    "s2_raw": "1e5bd963fb7e5bc266926e8c1001416e3b485c16ad4a28edb5206fbbd01dfb96",
+    "adj_v2": "cf0466e846e6f4e352ad0dea3a5e089617f0fab2d0ba2e153451233698971f82",
+    "adj_v1": "c728e85995fb65ffc87810967049c2e902d5454cdde396f3289576804f751152",
+    "blind_key": "56b023b6cee5c2f7b2f8386b47e92e7253f0c37fe078b30c96001a1602593e36",
+    "per_item": "c1c5c3d31351d4efb2758cca5fb628ca8501104ebd45eeb3fa4d062d10ea50cd",
+    "eval_250": "b55131fd225008d5cb8c64c7e53f8ea66aac89c8b4bdb6a1d942a80cc822840d"
+  },
+  "counts": {
+    "total_items": 63,
+    "pre_adjudication_unanimous": 29,
+    "adjudicated_v2": 34,
+    "human_100_overlap": 24,
+    "new_sentences_non_overlap": 39,
+    "self_check_accept": 58,
+    "self_check_reject": 5,
+    "verifier_v1_accept": 62,
+    "verifier_v1_fail_ambiguous": 1
+  },
+  "pre_adjudication_iaa_n63": {
+    "track1": {
+      "n": 63,
+      "contingency_s1_s2": {
+        "TT": 41,
+        "TF": 12,
+        "FT": 4,
+        "FF": 6
+      },
+      "raw_agreement": 0.746032,
+      "raw_agreement_count": 47,
+      "p_e_kappa": 0.646259,
+      "cohens_kappa": 0.282051,
+      "p_e_ac1": 0.345679,
+      "gwets_ac1": 0.61186,
+      "mcnemar_discordant": {
+        "S1_only_true": 12,
+        "S2_only_true": 4
+      },
+      "mcnemar_exact_two_sided_p": 0.07681274
+    },
+    "track2": {
+      "n": 63,
+      "contingency_s1_s2": {
+        "TT": 26,
+        "TF": 6,
+        "FT": 16,
+        "FF": 15
+      },
+      "raw_agreement": 0.650794,
+      "raw_agreement_count": 41,
+      "p_e_kappa": 0.502646,
+      "cohens_kappa": 0.297872,
+      "p_e_ac1": 0.484757,
+      "gwets_ac1": 0.322249,
+      "mcnemar_discordant": {
+        "S1_only_true": 6,
+        "S2_only_true": 16
+      },
+      "mcnemar_exact_two_sided_p": 0.05247879
+    },
+    "unanimous_29_cross_track_cells": {
+      "T1_T_T2_T": 21,
+      "T1_T_T2_F": 6,
+      "T1_F_T2_T": 0,
+      "T1_F_T2_F": 2
+    }
+  },
+  "ppv_four_lenses": {
+    "adjudicated_full_63": {
+      "n": 63,
+      "track1": {
+        "k_faithful": 44,
+        "n_total": 63,
+        "ppv": 0.698413,
+        "ppv_pct": 69.84,
+        "wilson_95ci": [
+          0.576396,
+          0.797623
+        ],
+        "wilson_95ci_pct": [
+          57.64,
+          79.76
+        ],
+        "clopper_pearson_95ci": [
+          0.56975,
+          0.807689
+        ],
+        "clopper_pearson_95ci_pct": [
+          56.98,
+          80.77
+        ]
+      },
+      "track2": {
+        "k_faithful": 25,
+        "n_total": 63,
+        "ppv": 0.396825,
+        "ppv_pct": 39.68,
+        "wilson_95ci": [
+          0.285319,
+          0.520191
+        ],
+        "wilson_95ci_pct": [
+          28.53,
+          52.02
+        ],
+        "clopper_pearson_95ci": [
+          0.275691,
+          0.527993
+        ],
+        "clopper_pearson_95ci_pct": [
+          27.57,
+          52.8
+        ]
+      },
+      "cross_track_cells": {
+        "T1_T_T2_T": 25,
+        "T1_T_T2_F": 19,
+        "T1_F_T2_T": 0,
+        "T1_F_T2_F": 19
+      }
+    },
+    "pre_adjudication_unanimous_29": {
+      "n": 29,
+      "track1": {
+        "k_faithful": 27,
+        "n_total": 29,
+        "ppv": 0.931034,
+        "ppv_pct": 93.1,
+        "wilson_95ci": [
+          0.780354,
+          0.980879
+        ],
+        "wilson_95ci_pct": [
+          78.04,
+          98.09
+        ],
+        "clopper_pearson_95ci": [
+          0.772338,
+          0.991536
+        ],
+        "clopper_pearson_95ci_pct": [
+          77.23,
+          99.15
+        ]
+      },
+      "track2": {
+        "k_faithful": 21,
+        "n_total": 29,
+        "ppv": 0.724138,
+        "ppv_pct": 72.41,
+        "wilson_95ci": [
+          0.542829,
+          0.853012
+        ],
+        "wilson_95ci_pct": [
+          54.28,
+          85.3
+        ],
+        "clopper_pearson_95ci": [
+          0.527616,
+          0.87266
+        ],
+        "clopper_pearson_95ci_pct": [
+          52.76,
+          87.27
+        ]
+      },
+      "cross_track_cells": {
+        "T1_T_T2_T": 21,
+        "T1_T_T2_F": 6,
+        "T1_F_T2_T": 0,
+        "T1_F_T2_F": 2
+      }
+    },
+    "raw_s1_only_63": {
+      "n": 63,
+      "track1": {
+        "k_faithful": 53,
+        "n_total": 63,
+        "ppv": 0.84127,
+        "ppv_pct": 84.13,
+        "wilson_95ci": [
+          0.731884,
+          0.911429
+        ],
+        "wilson_95ci_pct": [
+          73.19,
+          91.14
+        ],
+        "clopper_pearson_95ci": [
+          0.727402,
+          0.921166
+        ],
+        "clopper_pearson_95ci_pct": [
+          72.74,
+          92.12
+        ]
+      },
+      "track2": {
+        "k_faithful": 32,
+        "n_total": 63,
+        "ppv": 0.507937,
+        "ppv_pct": 50.79,
+        "wilson_95ci": [
+          0.387629,
+          0.627332
+        ],
+        "wilson_95ci_pct": [
+          38.76,
+          62.73
+        ],
+        "clopper_pearson_95ci": [
+          0.378862,
+          0.636241
+        ],
+        "clopper_pearson_95ci_pct": [
+          37.89,
+          63.62
+        ]
+      },
+      "cross_track_cells": {
+        "T1_T_T2_T": 30,
+        "T1_T_T2_F": 23,
+        "T1_F_T2_T": 2,
+        "T1_F_T2_F": 8
+      }
+    },
+    "raw_s2_only_63": {
+      "n": 63,
+      "track1": {
+        "k_faithful": 45,
+        "n_total": 63,
+        "ppv": 0.714286,
+        "ppv_pct": 71.43,
+        "wilson_95ci": [
+          0.592973,
+          0.810968
+        ],
+        "wilson_95ci_pct": [
+          59.3,
+          81.1
+        ],
+        "clopper_pearson_95ci": [
+          0.586539,
+          0.821071
+        ],
+        "clopper_pearson_95ci_pct": [
+          58.65,
+          82.11
+        ]
+      },
+      "track2": {
+        "k_faithful": 42,
+        "n_total": 63,
+        "ppv": 0.666667,
+        "ppv_pct": 66.67,
+        "wilson_95ci": [
+          0.543672,
+          0.770504
+        ],
+        "wilson_95ci_pct": [
+          54.37,
+          77.05
+        ],
+        "clopper_pearson_95ci": [
+          0.536619,
+          0.780463
+        ],
+        "clopper_pearson_95ci_pct": [
+          53.66,
+          78.05
+        ]
+      },
+      "cross_track_cells": {
+        "T1_T_T2_T": 37,
+        "T1_T_T2_F": 8,
+        "T1_F_T2_T": 5,
+        "T1_F_T2_F": 13
+      }
+    }
+  },
+  "subsets": {
+    "self_check_reject_but_v2_accept": {
+      "n": 5,
+      "track1_faithful_count": 1,
+      "track2_faithful_count": 0,
+      "items": [
+        {
+          "blind_id": "Q011",
+          "item_id": "HealthFC/5296ba6dce58",
+          "dataset": "HealthFC",
+          "self_check": "REJECT (Extra-Atom)",
+          "verifier_v1": "ACCEPT",
+          "verifier_v2": "ACCEPT",
+          "in_human_100": false,
+          "gold_source": "pre_adjudication_unanimous",
+          "final_t1_faithful": false,
+          "final_t1_defects": [
+            "omission"
+          ],
+          "final_t2_faithful": false,
+          "final_t2_defects": [
+            "omission"
+          ],
+          "adj_rule_cited": null,
+          "adj_rationale": null
+        },
+        {
+          "blind_id": "Q019",
+          "item_id": "HealthFC/9bbb518a06aa",
+          "dataset": "HealthFC",
+          "self_check": "REJECT (Role-Swap)",
+          "verifier_v1": "ACCEPT",
+          "verifier_v2": "ACCEPT",
+          "in_human_100": true,
+          "gold_source": "adjudicated_v2",
+          "final_t1_faithful": false,
+          "final_t1_defects": [
+            "extra_atom"
+          ],
+          "final_t2_faithful": false,
+          "final_t2_defects": [
+            "omission",
+            "extra_atom"
+          ],
+          "adj_rule_cited": "R1+R4",
+          "adj_rationale": ""
+        },
+        {
+          "blind_id": "Q024",
+          "item_id": "HealthFC/0c8e1e409e3c",
+          "dataset": "HealthFC",
+          "self_check": "REJECT (Omission)",
+          "verifier_v1": "ACCEPT",
+          "verifier_v2": "ACCEPT",
+          "in_human_100": false,
+          "gold_source": "adjudicated_v2",
+          "final_t1_faithful": false,
+          "final_t1_defects": [
+            "omission"
+          ],
+          "final_t2_faithful": false,
+          "final_t2_defects": [
+            "omission"
+          ],
+          "adj_rule_cited": "R4",
+          "adj_rationale": ""
+        },
+        {
+          "blind_id": "Q035",
+          "item_id": "NLI4CT-P/2814220d9c70",
+          "dataset": "NLI4CT-P",
+          "self_check": "REJECT (Extra-Atom, Omission)",
+          "verifier_v1": "ACCEPT",
+          "verifier_v2": "ACCEPT",
+          "in_human_100": true,
+          "gold_source": "adjudicated_v2",
+          "final_t1_faithful": true,
+          "final_t1_defects": [],
+          "final_t2_faithful": false,
+          "final_t2_defects": [
+            "omission"
+          ],
+          "adj_rule_cited": "R4",
+          "adj_rationale": ""
+        },
+        {
+          "blind_id": "Q059",
+          "item_id": "HealthFC/d1f1c6bcf53c",
+          "dataset": "HealthFC",
+          "self_check": "REJECT (Omission)",
+          "verifier_v1": "ACCEPT",
+          "verifier_v2": "ACCEPT",
+          "in_human_100": false,
+          "gold_source": "pre_adjudication_unanimous",
+          "final_t1_faithful": false,
+          "final_t1_defects": [
+            "omission"
+          ],
+          "final_t2_faithful": false,
+          "final_t2_defects": [
+            "omission"
+          ],
+          "adj_rule_cited": null,
+          "adj_rationale": null
+        }
+      ]
+    },
+    "human_100_overlap_descriptive": {
+      "note": "Descriptive split only; no strong significance claim.",
+      "overlap_24_new_27b_ast": {
+        "n": 24,
+        "track1": {
+          "k_faithful": 18,
+          "n_total": 24,
+          "ppv": 0.75,
+          "ppv_pct": 75.0,
+          "wilson_95ci": [
+            0.551006,
+            0.880006
+          ],
+          "wilson_95ci_pct": [
+            55.1,
+            88.0
+          ],
+          "clopper_pearson_95ci": [
+            0.532887,
+            0.90227
+          ],
+          "clopper_pearson_95ci_pct": [
+            53.29,
+            90.23
+          ]
+        },
+        "track2": {
+          "k_faithful": 10,
+          "n_total": 24,
+          "ppv": 0.416667,
+          "ppv_pct": 41.67,
+          "wilson_95ci": [
+            0.244676,
+            0.611653
+          ],
+          "wilson_95ci_pct": [
+            24.47,
+            61.17
+          ],
+          "clopper_pearson_95ci": [
+            0.221097,
+            0.633569
+          ],
+          "clopper_pearson_95ci_pct": [
+            22.11,
+            63.36
+          ]
+        },
+        "cross_track_cells": {
+          "T1_T_T2_T": 10,
+          "T1_T_T2_F": 8,
+          "T1_F_T2_T": 0,
+          "T1_F_T2_F": 6
+        }
+      },
+      "new_39_sentences": {
+        "n": 39,
+        "track1": {
+          "k_faithful": 26,
+          "n_total": 39,
+          "ppv": 0.666667,
+          "ppv_pct": 66.67,
+          "wilson_95ci": [
+            0.509774,
+            0.79367
+          ],
+          "wilson_95ci_pct": [
+            50.98,
+            79.37
+          ],
+          "clopper_pearson_95ci": [
+            0.497828,
+            0.809119
+          ],
+          "clopper_pearson_95ci_pct": [
+            49.78,
+            80.91
+          ]
+        },
+        "track2": {
+          "k_faithful": 15,
+          "n_total": 39,
+          "ppv": 0.384615,
+          "ppv_pct": 38.46,
+          "wilson_95ci": [
+            0.248914,
+            0.541009
+          ],
+          "wilson_95ci_pct": [
+            24.89,
+            54.1
+          ],
+          "clopper_pearson_95ci": [
+            0.233639,
+            0.553809
+          ],
+          "clopper_pearson_95ci_pct": [
+            23.36,
+            55.38
+          ]
+        },
+        "cross_track_cells": {
+          "T1_T_T2_T": 15,
+          "T1_T_T2_F": 11,
+          "T1_F_T2_T": 0,
+          "T1_F_T2_F": 13
+        }
+      }
+    },
+    "by_dataset_descriptive": {
+      "BioRED": {
+        "n": 13,
+        "track1": {
+          "k_faithful": 13,
+          "n_total": 13,
+          "ppv": 1.0,
+          "ppv_pct": 100.0,
+          "wilson_95ci": [
+            0.771905,
+            1.0
+          ],
+          "wilson_95ci_pct": [
+            77.19,
+            100.0
+          ],
+          "clopper_pearson_95ci": [
+            0.752947,
+            1.0
+          ],
+          "clopper_pearson_95ci_pct": [
+            75.29,
+            100.0
+          ]
+        },
+        "track2": {
+          "k_faithful": 11,
+          "n_total": 13,
+          "ppv": 0.846154,
+          "ppv_pct": 84.62,
+          "wilson_95ci": [
+            0.577654,
+            0.956742
+          ],
+          "wilson_95ci_pct": [
+            57.77,
+            95.67
+          ],
+          "clopper_pearson_95ci": [
+            0.545529,
+            0.980793
+          ],
+          "clopper_pearson_95ci_pct": [
+            54.55,
+            98.08
+          ]
+        },
+        "cross_track_cells": {
+          "T1_T_T2_T": 11,
+          "T1_T_T2_F": 2,
+          "T1_F_T2_T": 0,
+          "T1_F_T2_F": 0
+        }
+      },
+      "CliniFact": {
+        "n": 7,
+        "track1": {
+          "k_faithful": 5,
+          "n_total": 7,
+          "ppv": 0.714286,
+          "ppv_pct": 71.43,
+          "wilson_95ci": [
+            0.358934,
+            0.917781
+          ],
+          "wilson_95ci_pct": [
+            35.89,
+            91.78
+          ],
+          "clopper_pearson_95ci": [
+            0.290421,
+            0.963307
+          ],
+          "clopper_pearson_95ci_pct": [
+            29.04,
+            96.33
+          ]
+        },
+        "track2": {
+          "k_faithful": 4,
+          "n_total": 7,
+          "ppv": 0.571429,
+          "ppv_pct": 57.14,
+          "wilson_95ci": [
+            0.250458,
+            0.84178
+          ],
+          "wilson_95ci_pct": [
+            25.05,
+            84.18
+          ],
+          "clopper_pearson_95ci": [
+            0.184052,
+            0.901012
+          ],
+          "clopper_pearson_95ci_pct": [
+            18.41,
+            90.1
+          ]
+        },
+        "cross_track_cells": {
+          "T1_T_T2_T": 4,
+          "T1_T_T2_F": 1,
+          "T1_F_T2_T": 0,
+          "T1_F_T2_F": 2
+        }
+      },
+      "HealthFC": {
+        "n": 17,
+        "track1": {
+          "k_faithful": 8,
+          "n_total": 17,
+          "ppv": 0.470588,
+          "ppv_pct": 47.06,
+          "wilson_95ci": [
+            0.261651,
+            0.690368
+          ],
+          "wilson_95ci_pct": [
+            26.17,
+            69.04
+          ],
+          "clopper_pearson_95ci": [
+            0.229833,
+            0.721882
+          ],
+          "clopper_pearson_95ci_pct": [
+            22.98,
+            72.19
+          ]
+        },
+        "track2": {
+          "k_faithful": 6,
+          "n_total": 17,
+          "ppv": 0.352941,
+          "ppv_pct": 35.29,
+          "wilson_95ci": [
+            0.173097,
+            0.586996
+          ],
+          "wilson_95ci_pct": [
+            17.31,
+            58.7
+          ],
+          "clopper_pearson_95ci": [
+            0.142097,
+            0.616716
+          ],
+          "clopper_pearson_95ci_pct": [
+            14.21,
+            61.67
+          ]
+        },
+        "cross_track_cells": {
+          "T1_T_T2_T": 6,
+          "T1_T_T2_F": 2,
+          "T1_F_T2_T": 0,
+          "T1_F_T2_F": 9
+        }
+      },
+      "NLI4CT-P": {
+        "n": 17,
+        "track1": {
+          "k_faithful": 15,
+          "n_total": 17,
+          "ppv": 0.882353,
+          "ppv_pct": 88.24,
+          "wilson_95ci": [
+            0.656636,
+            0.96712
+          ],
+          "wilson_95ci_pct": [
+            65.66,
+            96.71
+          ],
+          "clopper_pearson_95ci": [
+            0.635591,
+            0.985421
+          ],
+          "clopper_pearson_95ci_pct": [
+            63.56,
+            98.54
+          ]
+        },
+        "track2": {
+          "k_faithful": 2,
+          "n_total": 17,
+          "ppv": 0.117647,
+          "ppv_pct": 11.76,
+          "wilson_95ci": [
+            0.03288,
+            0.343364
+          ],
+          "wilson_95ci_pct": [
+            3.29,
+            34.34
+          ],
+          "clopper_pearson_95ci": [
+            0.014579,
+            0.364409
+          ],
+          "clopper_pearson_95ci_pct": [
+            1.46,
+            36.44
+          ]
+        },
+        "cross_track_cells": {
+          "T1_T_T2_T": 2,
+          "T1_T_T2_F": 13,
+          "T1_F_T2_T": 0,
+          "T1_F_T2_F": 2
+        }
+      },
+      "SciERC": {
+        "n": 9,
+        "track1": {
+          "k_faithful": 3,
+          "n_total": 9,
+          "ppv": 0.333333,
+          "ppv_pct": 33.33,
+          "wilson_95ci": [
+            0.120584,
+            0.645798
+          ],
+          "wilson_95ci_pct": [
+            12.06,
+            64.58
+          ],
+          "clopper_pearson_95ci": [
+            0.074855,
+            0.700705
+          ],
+          "clopper_pearson_95ci_pct": [
+            7.49,
+            70.07
+          ]
+        },
+        "track2": {
+          "k_faithful": 2,
+          "n_total": 9,
+          "ppv": 0.222222,
+          "ppv_pct": 22.22,
+          "wilson_95ci": [
+            0.063225,
+            0.547411
+          ],
+          "wilson_95ci_pct": [
+            6.32,
+            54.74
+          ],
+          "clopper_pearson_95ci": [
+            0.028145,
+            0.600094
+          ],
+          "clopper_pearson_95ci_pct": [
+            2.81,
+            60.01
+          ]
+        },
+        "cross_track_cells": {
+          "T1_T_T2_T": 2,
+          "T1_T_T2_F": 1,
+          "T1_F_T2_T": 0,
+          "T1_F_T2_F": 6
+        }
+      }
+    }
+  },
+  "repeat_atom_audit": {
+    "metadata_has_repeat_atom_count": 0,
+    "metadata_has_repeat_atom_blind_ids": [],
+    "runtime_compile_inventory_v2_count": 1,
+    "runtime_compile_inventory_v2_items": [
+      {
+        "blind_id": "Q049",
+        "item_id": "CliniFact/0b632bdbe590",
+        "verifier_v1": "FAIL-AMBIGUOUS",
+        "verifier_v2": "ACCEPT",
+        "repeat_atoms_runtime_v2": {
+          "HAS_AGENT": 2,
+          "HAS_THEME": 2
+        },
+        "final_t1_faithful": false,
+        "final_t2_faithful": false,
+        "gold_source": "adjudicated_v2"
+      }
+    ],
+    "candidate_ast_duplicate_atom_count": 1,
+    "candidate_ast_duplicate_atom_blind_ids": [
+      "Q049"
+    ],
+    "protocol_reconciliation_note": "Matches protocol Section 1: runtime compile_inventory_v2 yields 1/63 (CliniFact/0b632bdbe590, Q049, HAS_AGENT=2, HAS_THEME=2, v1=FAIL-AMBIGUOUS -> v2=ACCEPT), whereas legacy metadata has_repeat_atom yields 0/63."
+  },
+  "failure_mode_breakdown_full63": {
+    "t1": {
+      "total_unfaithful_items": 19,
+      "from_unanimous_items": 2,
+      "from_adjudicated_v2_items": 17,
+      "defect_counts_non_exclusive": {
+        "omission": {
+          "total": 13,
+          "from_unanimous": 2,
+          "from_adjudicated_v2": 11,
+          "blind_ids": [
+            "Q010",
+            "Q011",
+            "Q013",
+            "Q017",
+            "Q021",
+            "Q024",
+            "Q039",
+            "Q047",
+            "Q049",
+            "Q050",
+            "Q052",
+            "Q053",
+            "Q059"
+          ]
+        },
+        "collapse": {
+          "total": 0,
+          "from_unanimous": 0,
+          "from_adjudicated_v2": 0,
+          "blind_ids": []
+        },
+        "role_swap": {
+          "total": 6,
+          "from_unanimous": 0,
+          "from_adjudicated_v2": 6,
+          "blind_ids": [
+            "Q002",
+            "Q004",
+            "Q013",
+            "Q014",
+            "Q030",
+            "Q050"
+          ]
+        },
+        "extra_atom": {
+          "total": 5,
+          "from_unanimous": 0,
+          "from_adjudicated_v2": 5,
+          "blind_ids": [
+            "Q004",
+            "Q019",
+            "Q021",
+            "Q030",
+            "Q042"
+          ]
+        },
+        "ambiguous": {
+          "total": 1,
+          "from_unanimous": 0,
+          "from_adjudicated_v2": 1,
+          "blind_ids": [
+            "Q049"
+          ]
+        }
+      }
+    },
+    "t2": {
+      "total_unfaithful_items": 38,
+      "from_unanimous_items": 8,
+      "from_adjudicated_v2_items": 30,
+      "defect_counts_non_exclusive": {
+        "omission": {
+          "total": 35,
+          "from_unanimous": 8,
+          "from_adjudicated_v2": 27,
+          "blind_ids": [
+            "Q003",
+            "Q004",
+            "Q006",
+            "Q007",
+            "Q008",
+            "Q009",
+            "Q010",
+            "Q011",
+            "Q013",
+            "Q017",
+            "Q019",
+            "Q021",
+            "Q023",
+            "Q024",
+            "Q027",
+            "Q030",
+            "Q031",
+            "Q035",
+            "Q038",
+            "Q039",
+            "Q040",
+            "Q043",
+            "Q044",
+            "Q046",
+            "Q047",
+            "Q049",
+            "Q050",
+            "Q051",
+            "Q052",
+            "Q053",
+            "Q054",
+            "Q055",
+            "Q059",
+            "Q061",
+            "Q062"
+          ]
+        },
+        "collapse": {
+          "total": 0,
+          "from_unanimous": 0,
+          "from_adjudicated_v2": 0,
+          "blind_ids": []
+        },
+        "role_swap": {
+          "total": 6,
+          "from_unanimous": 0,
+          "from_adjudicated_v2": 6,
+          "blind_ids": [
+            "Q002",
+            "Q004",
+            "Q013",
+            "Q014",
+            "Q030",
+            "Q050"
+          ]
+        },
+        "extra_atom": {
+          "total": 5,
+          "from_unanimous": 0,
+          "from_adjudicated_v2": 5,
+          "blind_ids": [
+            "Q004",
+            "Q019",
+            "Q021",
+            "Q030",
+            "Q042"
+          ]
+        },
+        "ambiguous": {
+          "total": 1,
+          "from_unanimous": 0,
+          "from_adjudicated_v2": 1,
+          "blind_ids": [
+            "Q049"
+          ]
+        }
+      }
+    }
+  },
+  "sensitivity_v1_vs_v2_audit": {
+    "note": "Descriptive audit comparison only; v2 (cf0466e8...) is the primary adjudicated gold.",
+    "v1_sha256": "c728e85995fb65ffc87810967049c2e902d5454cdde396f3289576804f751152",
+    "v2_sha256": "cf0466e846e6f4e352ad0dea3a5e089617f0fab2d0ba2e153451233698971f82",
+    "v1_full63": {
+      "n": 63,
+      "track1": {
+        "k_faithful": 44,
+        "n_total": 63,
+        "ppv": 0.698413,
+        "ppv_pct": 69.84,
+        "wilson_95ci": [
+          0.576396,
+          0.797623
+        ],
+        "wilson_95ci_pct": [
+          57.64,
+          79.76
+        ],
+        "clopper_pearson_95ci": [
+          0.56975,
+          0.807689
+        ],
+        "clopper_pearson_95ci_pct": [
+          56.98,
+          80.77
+        ]
+      },
+      "track2": {
+        "k_faithful": 27,
+        "n_total": 63,
+        "ppv": 0.428571,
+        "ppv_pct": 42.86,
+        "wilson_95ci": [
+          0.313969,
+          0.551384
+        ],
+        "wilson_95ci_pct": [
+          31.4,
+          55.14
+        ],
+        "clopper_pearson_95ci": [
+          0.304554,
+          0.559529
+        ],
+        "clopper_pearson_95ci_pct": [
+          30.46,
+          55.95
+        ]
+      },
+      "cross_track_cells": {
+        "T1_T_T2_T": 25,
+        "T1_T_T2_F": 19,
+        "T1_F_T2_T": 2,
+        "T1_F_T2_F": 17
+      }
+    },
+    "v2_full63": {
+      "n": 63,
+      "track1": {
+        "k_faithful": 44,
+        "n_total": 63,
+        "ppv": 0.698413,
+        "ppv_pct": 69.84,
+        "wilson_95ci": [
+          0.576396,
+          0.797623
+        ],
+        "wilson_95ci_pct": [
+          57.64,
+          79.76
+        ],
+        "clopper_pearson_95ci": [
+          0.56975,
+          0.807689
+        ],
+        "clopper_pearson_95ci_pct": [
+          56.98,
+          80.77
+        ]
+      },
+      "track2": {
+        "k_faithful": 25,
+        "n_total": 63,
+        "ppv": 0.396825,
+        "ppv_pct": 39.68,
+        "wilson_95ci": [
+          0.285319,
+          0.520191
+        ],
+        "wilson_95ci_pct": [
+          28.53,
+          52.02
+        ],
+        "clopper_pearson_95ci": [
+          0.275691,
+          0.527993
+        ],
+        "clopper_pearson_95ci_pct": [
+          27.57,
+          52.8
+        ]
+      },
+      "cross_track_cells": {
+        "T1_T_T2_T": 25,
+        "T1_T_T2_F": 19,
+        "T1_F_T2_T": 0,
+        "T1_F_T2_F": 19
+      }
+    },
+    "items_with_any_bool_change_count": 6,
+    "items_with_any_bool_change_blind_ids": [
+      "Q013",
+      "Q017",
+      "Q047",
+      "Q050",
+      "Q051",
+      "Q052"
+    ],
+    "items_with_overall_faithful_change": [
+      {
+        "blind_id": "Q017",
+        "item_id": "HealthFC/8ec0ef1327f3",
+        "v1_t1_faithful": false,
+        "v2_t1_faithful": false,
+        "v1_t2_faithful": true,
+        "v2_t2_faithful": false,
+        "v1_t2_defects": [],
+        "v2_t2_defects": [
+          "omission"
+        ]
+      },
+      {
+        "blind_id": "Q052",
+        "item_id": "SciERC/ad46a0ce3f0f",
+        "v1_t1_faithful": false,
+        "v2_t1_faithful": false,
+        "v1_t2_faithful": true,
+        "v2_t2_faithful": false,
+        "v1_t2_defects": [],
+        "v2_t2_defects": [
+          "omission"
+        ]
+      }
+    ]
+  },
+  "audit_notes": {
+    "human_judgments_modified": false,
+    "missing_adj_rationale_count": 22,
+    "missing_adj_rationale_blind_ids": [
+      "Q008",
+      "Q013",
+      "Q019",
+      "Q020",
+      "Q021",
+      "Q022",
+      "Q024",
+      "Q027",
+      "Q035",
+      "Q042",
+      "Q044",
+      "Q047",
+      "Q049",
+      "Q050",
+      "Q051",
+      "Q052",
+      "Q053",
+      "Q054",
+      "Q056",
+      "Q057",
+      "Q061",
+      "Q062"
+    ],
+    "role_swap_true_in_v2_count": 6,
+    "role_swap_true_in_v2_note": "6 items in v2 carry adj_t1_role_swap=true & adj_t2_role_swap=true without altering human labels: Q002 explicitly writes 'wrong agent span selected, not A/B swap' [translated from Chinese note]; Q004 and Q030 are defect_subtype_only items where S1 & S2 already agreed overall_faithful=false; Q013, Q014, and Q050 are S1=T vs S2=F disagreements involving passive/agent-phrase uncertainty (Q013/Q050 also lack adj_rationale).",
+    "role_swap_true_in_v2_items": [
+      {
+        "blind_id": "Q002",
+        "disagreement_scope": "t1_and_t2_overall",
+        "adj_t1_role_swap": true,
+        "adj_t2_role_swap": true,
+        "adj_t1_overall_faithful": false,
+        "adj_t2_overall_faithful": false,
+        "adj_rule_cited": "R3",
+        "adj_rationale": "wrong agent span selected, not A/B swap [translated from Chinese note]"
+      },
+      {
+        "blind_id": "Q004",
+        "disagreement_scope": "defect_subtype_only",
+        "adj_t1_role_swap": true,
+        "adj_t2_role_swap": true,
+        "adj_t1_overall_faithful": false,
+        "adj_t2_overall_faithful": false,
+        "adj_rule_cited": "R2+R3+R4",
+        "adj_rationale": "wrong direction of effect [translated from Chinese note]"
+      },
+      {
+        "blind_id": "Q013",
+        "disagreement_scope": "t1_and_t2_overall",
+        "adj_t1_role_swap": true,
+        "adj_t2_role_swap": true,
+        "adj_t1_overall_faithful": false,
+        "adj_t2_overall_faithful": false,
+        "adj_rule_cited": "R3+R4",
+        "adj_rationale": ""
+      },
+      {
+        "blind_id": "Q014",
+        "disagreement_scope": "t1_and_t2_overall",
+        "adj_t1_role_swap": true,
+        "adj_t2_role_swap": true,
+        "adj_t1_overall_faithful": false,
+        "adj_t2_overall_faithful": false,
+        "adj_rule_cited": "R3",
+        "adj_rationale": "cannot reconstruct [translated from Chinese note]"
+      },
+      {
+        "blind_id": "Q030",
+        "disagreement_scope": "defect_subtype_only",
+        "adj_t1_role_swap": true,
+        "adj_t2_role_swap": true,
+        "adj_t1_overall_faithful": false,
+        "adj_t2_overall_faithful": false,
+        "adj_rule_cited": "R1+R3+R4",
+        "adj_rationale": "only partial meaning [translated from Chinese note]"
+      },
+      {
+        "blind_id": "Q050",
+        "disagreement_scope": "t1_overall_only",
+        "adj_t1_role_swap": true,
+        "adj_t2_role_swap": true,
+        "adj_t1_overall_faithful": false,
+        "adj_t2_overall_faithful": false,
+        "adj_rule_cited": "R3+R4",
+        "adj_rationale": ""
+      }
+    ],
+    "option_b_bias_disclosure": "Pure 63-item v2=ACCEPT design without v2=REJECT decoys carries acceptance-rate expectation bias risk (may systematically overestimate PPV). FPR/FNR/recall/specificity/accuracy are unidentifiable and strictly excluded."
+  }
+}

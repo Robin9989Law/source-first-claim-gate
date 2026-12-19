@@ -25,3 +25,12 @@ code/reproduction/outputs/
 outputs/eval_250/
 outputs/eval_250_qwen38_27b/
 outputs/smoke_20/
+
+# Stage 4a re-annotation & Stage 4b 27B PPV raw / text-bearing files
+outputs/stage4b_qwen38_accept63/eval_stats_results/stage4b_merged_63items.jsonl
+outputs/stage4b_qwen38_accept63/raw_returns/
+outputs/stage4b_qwen38_accept63/adjudication/
+outputs/stage4b_qwen38_accept63/distribute_to_students/
+outputs/stage4_human_100/reannotation_n1_n2/*.csv
+*.html
+*.zip
