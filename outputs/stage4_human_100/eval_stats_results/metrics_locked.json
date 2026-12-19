@@ -18,7 +18,7 @@
     "n_adjudicated": 115,
     "gold_jsonl_sha256": "6822240da10bccb9d120a029c6b6a2c23c4eb4e85c5a4b36592a5306265db379",
     "records_jsonl_sha256": "925eaff7fc549592dea502aec25c7255b7fa39ecaed25a831a32f5d87211bac6",
-    "audit_stats_path": "/Users/robinlaw/.gemini/config/plugins/llm-research/skills/experiment-redline-audit/scripts/audit_stats.py",
+    "audit_stats_path": "<LOCAL_PLUGIN_PATH>/audit_stats.py",
     "long_table_human100_t1": "outputs/stage4_human_100/eval_stats_results/long_table_human100_t1.jsonl",
     "long_table_human100_t2": "outputs/stage4_human_100/eval_stats_results/long_table_human100_t2.jsonl"
   },

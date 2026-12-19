@@ -98,6 +98,8 @@ python3 reproduction/check_cross_dataset.py
 
 Directory and recorded internal path references (`code/implementation/`, `code/checks/`, `code/reproduction/`, `round2_annotated`, and `round3_annotated`) were normalized from non-ASCII internal folder names to English for this public release. All dataset IDs, numeric evaluation metrics, and SHA-256 checksums remain unchanged.
 
+**Data Integrity Note:** Only line 21 (`metadata.audit_stats_path`) of `outputs/stage4_human_100/eval_stats_results/metrics_locked.json` was redacted from a local machine path to `"<LOCAL_PLUGIN_PATH>/audit_stats.py"` with zero numeric or structural changes (original frozen SHA-256: `0fcfb56b3e8441f31dd24830666c5575295b8cb0a7a597a77f14b12664bf3fc3`; public copy SHA-256: `1a0fb7b3d31b66628de02b7cf0d02cdf44fc8dd6fcc32736958fa9b1653251c1`).
+
 ---
 
 ## License
