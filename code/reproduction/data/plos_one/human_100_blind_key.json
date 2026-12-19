@@ -1,0 +1,1612 @@
+{
+  "seed": 202603,
+  "n_sentences": 100,
+  "n_blind_slots": 200,
+  "note": "Keep isolated from annotators until Stage 4 dual-blind adjudication completes.",
+  "annotator1_order": [
+    "H109",
+    "H079",
+    "H192",
+    "H161",
+    "H184",
+    "H090",
+    "H069",
+    "H115",
+    "H042",
+    "H063",
+    "H009",
+    "H141",
+    "H171",
+    "H035",
+    "H016",
+    "H153",
+    "H002",
+    "H062",
+    "H181",
+    "H072",
+    "H118",
+    "H106",
+    "H024",
+    "H018",
+    "H051",
+    "H041",
+    "H097",
+    "H160",
+    "H060",
+    "H010",
+    "H085",
+    "H027",
+    "H099",
+    "H019",
+    "H082",
+    "H008",
+    "H183",
+    "H021",
+    "H199",
+    "H067",
+    "H058",
+    "H167",
+    "H005",
+    "H177",
+    "H117",
+    "H186",
+    "H029",
+    "H150",
+    "H098",
+    "H135",
+    "H084",
+    "H174",
+    "H122",
+    "H136",
+    "H166",
+    "H030",
+    "H003",
+    "H137",
+    "H146",
+    "H055",
+    "H127",
+    "H170",
+    "H026",
+    "H032",
+    "H034",
+    "H070",
+    "H188",
+    "H195",
+    "H155",
+    "H113",
+    "H196",
+    "H017",
+    "H139",
+    "H134",
+    "H119",
+    "H163",
+    "H096",
+    "H114",
+    "H028",
+    "H180",
+    "H081",
+    "H144",
+    "H148",
+    "H112",
+    "H095",
+    "H061",
+    "H093",
+    "H164",
+    "H172",
+    "H128",
+    "H077",
+    "H182",
+    "H031",
+    "H108",
+    "H004",
+    "H168",
+    "H185",
+    "H043",
+    "H046",
+    "H197",
+    "H045",
+    "H169",
+    "H175",
+    "H154",
+    "H152",
+    "H110",
+    "H050",
+    "H091",
+    "H011",
+    "H173",
+    "H131",
+    "H036",
+    "H191",
+    "H086",
+    "H047",
+    "H075",
+    "H162",
+    "H037",
+    "H142",
+    "H056",
+    "H065",
+    "H022",
+    "H143",
+    "H066",
+    "H165",
+    "H179",
+    "H124",
+    "H087",
+    "H073",
+    "H176",
+    "H001",
+    "H040",
+    "H101",
+    "H200",
+    "H100",
+    "H140",
+    "H057",
+    "H078",
+    "H129",
+    "H147",
+    "H006",
+    "H145",
+    "H015",
+    "H138",
+    "H187",
+    "H104",
+    "H092",
+    "H007",
+    "H020",
+    "H089",
+    "H194",
+    "H116",
+    "H132",
+    "H156",
+    "H088",
+    "H120",
+    "H059",
+    "H103",
+    "H012",
+    "H094",
+    "H157",
+    "H038",
+    "H074",
+    "H049",
+    "H198",
+    "H083",
+    "H102",
+    "H039",
+    "H159",
+    "H025",
+    "H107",
+    "H133",
+    "H071",
+    "H193",
+    "H158",
+    "H151",
+    "H076",
+    "H080",
+    "H189",
+    "H064",
+    "H044",
+    "H068",
+    "H149",
+    "H123",
+    "H054",
+    "H125",
+    "H052",
+    "H178",
+    "H048",
+    "H105",
+    "H014",
+    "H053",
+    "H023",
+    "H033",
+    "H130",
+    "H126",
+    "H190",
+    "H121",
+    "H013",
+    "H111"
+  ],
+  "annotator2_order": [
+    "H056",
+    "H069",
+    "H082",
+    "H130",
+    "H133",
+    "H122",
+    "H075",
+    "H073",
+    "H194",
+    "H024",
+    "H162",
+    "H126",
+    "H129",
+    "H039",
+    "H044",
+    "H199",
+    "H114",
+    "H092",
+    "H193",
+    "H104",
+    "H123",
+    "H135",
+    "H015",
+    "H009",
+    "H089",
+    "H124",
+    "H094",
+    "H087",
+    "H167",
+    "H086",
+    "H154",
+    "H007",
+    "H002",
+    "H157",
+    "H033",
+    "H195",
+    "H070",
+    "H077",
+    "H001",
+    "H138",
+    "H068",
+    "H060",
+    "H145",
+    "H152",
+    "H147",
+    "H160",
+    "H010",
+    "H192",
+    "H165",
+    "H012",
+    "H179",
+    "H121",
+    "H153",
+    "H072",
+    "H137",
+    "H103",
+    "H159",
+    "H032",
+    "H098",
+    "H051",
+    "H004",
+    "H150",
+    "H158",
+    "H064",
+    "H134",
+    "H014",
+    "H008",
+    "H140",
+    "H174",
+    "H198",
+    "H066",
+    "H127",
+    "H132",
+    "H113",
+    "H085",
+    "H116",
+    "H018",
+    "H050",
+    "H110",
+    "H019",
+    "H149",
+    "H120",
+    "H102",
+    "H178",
+    "H034",
+    "H020",
+    "H172",
+    "H107",
+    "H088",
+    "H061",
+    "H003",
+    "H169",
+    "H046",
+    "H175",
+    "H016",
+    "H109",
+    "H065",
+    "H148",
+    "H144",
+    "H115",
+    "H197",
+    "H091",
+    "H021",
+    "H143",
+    "H090",
+    "H079",
+    "H045",
+    "H112",
+    "H095",
+    "H062",
+    "H164",
+    "H105",
+    "H013",
+    "H074",
+    "H042",
+    "H142",
+    "H168",
+    "H161",
+    "H101",
+    "H136",
+    "H063",
+    "H181",
+    "H186",
+    "H125",
+    "H173",
+    "H163",
+    "H037",
+    "H057",
+    "H040",
+    "H119",
+    "H076",
+    "H166",
+    "H111",
+    "H052",
+    "H059",
+    "H083",
+    "H080",
+    "H099",
+    "H177",
+    "H053",
+    "H188",
+    "H035",
+    "H151",
+    "H022",
+    "H047",
+    "H023",
+    "H027",
+    "H043",
+    "H058",
+    "H096",
+    "H196",
+    "H139",
+    "H048",
+    "H049",
+    "H006",
+    "H176",
+    "H155",
+    "H183",
+    "H170",
+    "H026",
+    "H128",
+    "H156",
+    "H038",
+    "H030",
+    "H180",
+    "H141",
+    "H097",
+    "H036",
+    "H081",
+    "H184",
+    "H071",
+    "H041",
+    "H017",
+    "H055",
+    "H106",
+    "H182",
+    "H117",
+    "H146",
+    "H078",
+    "H187",
+    "H093",
+    "H200",
+    "H191",
+    "H185",
+    "H025",
+    "H011",
+    "H054",
+    "H067",
+    "H108",
+    "H100",
+    "H171",
+    "H084",
+    "H029",
+    "H190",
+    "H031",
+    "H005",
+    "H131",
+    "H028",
+    "H189",
+    "H118"
+  ],
+  "mapping": {
+    "H001": {
+      "item_id": "NLI4CT-P/278b9556bf30",
+      "dataset": "NLI4CT-P",
+      "text_sha256": "278b9556bf30a284db0c5f9f30cf92ea49835f7e373106ff26b11418c14180fd",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H002": {
+      "item_id": "BioRED/1788bc310116",
+      "dataset": "BioRED",
+      "text_sha256": "1788bc31011654c84b7be639687850cf33ae78cd354a4245920f36f8d5884135",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H003": {
+      "item_id": "SciERC/64b62f863b2a",
+      "dataset": "SciERC",
+      "text_sha256": "64b62f863b2ac27a5b0297623866adb72cfd1bbb347480eb722ae831bb5f9c8d",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H004": {
+      "item_id": "HealthFC/222b47df0c6a",
+      "dataset": "HealthFC",
+      "text_sha256": "222b47df0c6aaf91b3a4bf6dce25c324aae9c00eee9af5ac5c7528c162228e0b",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H005": {
+      "item_id": "NLI4CT-P/ce2ce2d51356",
+      "dataset": "NLI4CT-P",
+      "text_sha256": "ce2ce2d513561224bc7648295c74d98751bc9a0c9f49727b326c641d786e63a6",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H006": {
+      "item_id": "HealthFC/089eb1a8c25c",
+      "dataset": "HealthFC",
+      "text_sha256": "089eb1a8c25c334b61a6c2159f2715d76a746426e0b90471ad5757287ab86cc0",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H007": {
+      "item_id": "CliniFact/83915a338c34",
+      "dataset": "CliniFact",
+      "text_sha256": "83915a338c340253aba9641d637348f4ed8c7f9b91a01f0b544fa59615b4f3e0",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H008": {
+      "item_id": "HealthFC/9bbb518a06aa",
+      "dataset": "HealthFC",
+      "text_sha256": "9bbb518a06aa9a6581e312d57291ba4a4cbad8a19c2c44af3b80d7621a253ccb",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H009": {
+      "item_id": "NLI4CT-P/2814220d9c70",
+      "dataset": "NLI4CT-P",
+      "text_sha256": "2814220d9c70704fec42c6080f5dc5a189336b7ccd9541ae0069ef5e2c91d8fc",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H010": {
+      "item_id": "SciERC/81198182e49a",
+      "dataset": "SciERC",
+      "text_sha256": "81198182e49aa1fef4e71cca5fb780cad6ae78cca9c8215886b340cc01d7e5d0",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H011": {
+      "item_id": "NLI4CT-P/debf4e1e6ddd",
+      "dataset": "NLI4CT-P",
+      "text_sha256": "debf4e1e6dddd1280cdd79fa0b3e5d62a341b9e5325dd36ad9d8724f20efd578",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H012": {
+      "item_id": "HealthFC/660a7c318d80",
+      "dataset": "HealthFC",
+      "text_sha256": "660a7c318d805aa2058d60cc6f15c7f5f29d973787fa96dd013a3c4a21633bec",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H013": {
+      "item_id": "NLI4CT-P/ce2ce2d51356",
+      "dataset": "NLI4CT-P",
+      "text_sha256": "ce2ce2d513561224bc7648295c74d98751bc9a0c9f49727b326c641d786e63a6",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H014": {
+      "item_id": "BioRED/876cd91bc35a",
+      "dataset": "BioRED",
+      "text_sha256": "876cd91bc35a9b1e77bf75e242a05ded910ea69dac1e8ebbed610b5269dca489",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H015": {
+      "item_id": "BioRED/2d9d680e7a53",
+      "dataset": "BioRED",
+      "text_sha256": "2d9d680e7a53d3ff50831b849eae9b04eb57286e52ea3fc0583ffcda37614bb9",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H016": {
+      "item_id": "NLI4CT-P/0680ffb27810",
+      "dataset": "NLI4CT-P",
+      "text_sha256": "0680ffb27810a41fcc2ffcba8aefff814f5e2a941fcc1a30bcf2e41d2750ab81",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H017": {
+      "item_id": "BioRED/bef914ab0c63",
+      "dataset": "BioRED",
+      "text_sha256": "bef914ab0c631533a8e03a0a0f72d68cd602571ed3c6fcd5aedeb6ad6ef49acb",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H018": {
+      "item_id": "SciERC/2457a5556829",
+      "dataset": "SciERC",
+      "text_sha256": "2457a55568294423788997fa9ae86ed7bd1d4b820eab827bcce24298c795da62",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H019": {
+      "item_id": "SciERC/95ad6d912150",
+      "dataset": "SciERC",
+      "text_sha256": "95ad6d912150e37a748ec43c68f33f55cd1db90d24d54d981fc43b06ba5c4bdd",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H020": {
+      "item_id": "NLI4CT-P/debf4e1e6ddd",
+      "dataset": "NLI4CT-P",
+      "text_sha256": "debf4e1e6dddd1280cdd79fa0b3e5d62a341b9e5325dd36ad9d8724f20efd578",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H021": {
+      "item_id": "BioRED/b88f888eab81",
+      "dataset": "BioRED",
+      "text_sha256": "b88f888eab810b4f72c916370c1fa6ac0f3bf43b6d2bb3219aa6544ca3a7af08",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H022": {
+      "item_id": "CliniFact/db872c83e616",
+      "dataset": "CliniFact",
+      "text_sha256": "db872c83e616b50e868eb6cff5d6d14f9a4c7040710abe5414c82211402528c6",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H023": {
+      "item_id": "SciERC/fcc38dc3e9d7",
+      "dataset": "SciERC",
+      "text_sha256": "fcc38dc3e9d7db49c85d9f322e4f599d245a33485707b521d3b89e313a67bb9a",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H024": {
+      "item_id": "CliniFact/db872c83e616",
+      "dataset": "CliniFact",
+      "text_sha256": "db872c83e616b50e868eb6cff5d6d14f9a4c7040710abe5414c82211402528c6",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H025": {
+      "item_id": "HealthFC/bb4396941e0d",
+      "dataset": "HealthFC",
+      "text_sha256": "bb4396941e0dc24d19d5230cc5f841b846e2410424ac993fb952b99a4f549abc",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H026": {
+      "item_id": "BioRED/3974f530365b",
+      "dataset": "BioRED",
+      "text_sha256": "3974f530365b88867064b87b734c162d56ea84fbb354b7aa198f3c4727235ee5",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H027": {
+      "item_id": "NLI4CT-P/245d91703fd7",
+      "dataset": "NLI4CT-P",
+      "text_sha256": "245d91703fd70e6f14eb7e13493ad13fd1e5de43a4cdb7d3ef625b741a5ede6c",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H028": {
+      "item_id": "SciERC/673fa7b92c4f",
+      "dataset": "SciERC",
+      "text_sha256": "673fa7b92c4fa995458c1a402a0c2634b47fbf59f4b5b941888726a0461c3c1b",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H029": {
+      "item_id": "SciERC/914baa90f150",
+      "dataset": "SciERC",
+      "text_sha256": "914baa90f1508f358f9397f338707cef2370325161c09c2a6258fe4aa37e3da5",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H030": {
+      "item_id": "CliniFact/aacd2e658a02",
+      "dataset": "CliniFact",
+      "text_sha256": "aacd2e658a022535513aad85fbb69930bd4c6a2d74bcb3f048c53b330b602951",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H031": {
+      "item_id": "CliniFact/2e12640ce14f",
+      "dataset": "CliniFact",
+      "text_sha256": "2e12640ce14fee36f406d8052795a6ea3900a3aba95eada095f741c84862b55e",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H032": {
+      "item_id": "CliniFact/aec38c634933",
+      "dataset": "CliniFact",
+      "text_sha256": "aec38c634933b2882db38c358822f3a0bee604a5ce506cb5e488cc9aaeac1442",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H033": {
+      "item_id": "NLI4CT-P/925581be678b",
+      "dataset": "NLI4CT-P",
+      "text_sha256": "925581be678b8bd6eebef39238502d3bfed5e0c10efe3b660bd1cbd84b63cc71",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H034": {
+      "item_id": "BioRED/d2c162d047ce",
+      "dataset": "BioRED",
+      "text_sha256": "d2c162d047ce9cfef96ad500240e4a27d3a5b326d021b33e596878e7eb1eb2dc",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H035": {
+      "item_id": "BioRED/26f8e64a8059",
+      "dataset": "BioRED",
+      "text_sha256": "26f8e64a80597d52b19b6fddbf0c8a822ee00ac495e403202f26aff1108611c0",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H036": {
+      "item_id": "NLI4CT-P/a941019da73c",
+      "dataset": "NLI4CT-P",
+      "text_sha256": "a941019da73cea8a4ea2fdd68c1ba820470fdea2c3b8542076a8a24c3dee7810",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H037": {
+      "item_id": "NLI4CT-P/4ef01b01394f",
+      "dataset": "NLI4CT-P",
+      "text_sha256": "4ef01b01394fc47dfe3cbc5473b0545c1bf8c985390c11cc66b43e007ea1a6a5",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H038": {
+      "item_id": "HealthFC/089eb1a8c25c",
+      "dataset": "HealthFC",
+      "text_sha256": "089eb1a8c25c334b61a6c2159f2715d76a746426e0b90471ad5757287ab86cc0",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H039": {
+      "item_id": "SciERC/26c653fe443f",
+      "dataset": "SciERC",
+      "text_sha256": "26c653fe443f05caed10d0cae6750021ca02287f02d3e9295b265ab8c64f1490",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H040": {
+      "item_id": "NLI4CT-P/2814220d9c70",
+      "dataset": "NLI4CT-P",
+      "text_sha256": "2814220d9c70704fec42c6080f5dc5a189336b7ccd9541ae0069ef5e2c91d8fc",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H041": {
+      "item_id": "NLI4CT-P/a941019da73c",
+      "dataset": "NLI4CT-P",
+      "text_sha256": "a941019da73cea8a4ea2fdd68c1ba820470fdea2c3b8542076a8a24c3dee7810",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H042": {
+      "item_id": "HealthFC/58aa0df30a50",
+      "dataset": "HealthFC",
+      "text_sha256": "58aa0df30a5003add00c51e8fa66a8f4c06cce0e138d3c86cfb2e1f0b681ae60",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H043": {
+      "item_id": "HealthFC/9c7dd4112bdb",
+      "dataset": "HealthFC",
+      "text_sha256": "9c7dd4112bdb9161d2d45b5c67b795c80763c48190aeb685b763613597622c69",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H044": {
+      "item_id": "SciERC/9ab6f9d1ce20",
+      "dataset": "SciERC",
+      "text_sha256": "9ab6f9d1ce200e433db4aa08145d76fe607600e929aec50770c83c4b60cb85aa",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H045": {
+      "item_id": "CliniFact/9afc2cc2fc55",
+      "dataset": "CliniFact",
+      "text_sha256": "9afc2cc2fc551ffe384cf8bbb1e4059947d2ca91ae2b7c6b2a7d51e7b7756582",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H046": {
+      "item_id": "HealthFC/35e1b7fe68da",
+      "dataset": "HealthFC",
+      "text_sha256": "35e1b7fe68da062c2923c7baa3d379e83767a786b6e47de7b30948663367e5b3",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H047": {
+      "item_id": "CliniFact/2e12640ce14f",
+      "dataset": "CliniFact",
+      "text_sha256": "2e12640ce14fee36f406d8052795a6ea3900a3aba95eada095f741c84862b55e",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H048": {
+      "item_id": "NLI4CT-P/509f1e69b611",
+      "dataset": "NLI4CT-P",
+      "text_sha256": "509f1e69b61128e51e2baff3fa937790e9c8eec450f27c738eb292442345749c",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H049": {
+      "item_id": "CliniFact/6569b3ff3da8",
+      "dataset": "CliniFact",
+      "text_sha256": "6569b3ff3da8bc21e2de5b705f10fb3a0b0644f51fabd85e7e9901f33380bfbe",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H050": {
+      "item_id": "BioRED/b11f15ff124a",
+      "dataset": "BioRED",
+      "text_sha256": "b11f15ff124ad22b28f2676c7a0668ca62ba3130d43cd2d8ab16af206981b278",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H051": {
+      "item_id": "SciERC/d44ec658fe09",
+      "dataset": "SciERC",
+      "text_sha256": "d44ec658fe09b1335b8faf1ad0c1e7d25d380e5da078ec3f97c48a2ccd307c97",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H052": {
+      "item_id": "SciERC/c15d348ce206",
+      "dataset": "SciERC",
+      "text_sha256": "c15d348ce2068ec6201331b7c123e77b489dd6fd2ca0e0ea72daaec612834680",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H053": {
+      "item_id": "HealthFC/222b47df0c6a",
+      "dataset": "HealthFC",
+      "text_sha256": "222b47df0c6aaf91b3a4bf6dce25c324aae9c00eee9af5ac5c7528c162228e0b",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H054": {
+      "item_id": "BioRED/f15ad1acc4c5",
+      "dataset": "BioRED",
+      "text_sha256": "f15ad1acc4c590faa213fb3717f039e4e4dba40e5f78ba118bc5da8e513d365d",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H055": {
+      "item_id": "SciERC/ea461cee59c8",
+      "dataset": "SciERC",
+      "text_sha256": "ea461cee59c8ee2f4d887e69ecfe770ca09787f12c6967568dbe1943f3486452",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H056": {
+      "item_id": "NLI4CT-P/7188166b1c42",
+      "dataset": "NLI4CT-P",
+      "text_sha256": "7188166b1c42e781779043992ddf01bbea40dac9ad3f5b52909961b9c931ab04",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H057": {
+      "item_id": "NLI4CT-P/ac9388b7b4f1",
+      "dataset": "NLI4CT-P",
+      "text_sha256": "ac9388b7b4f1c5935958589d89c626530ae7eb7710219e55b682032addb54193",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H058": {
+      "item_id": "CliniFact/3182bcc36dfd",
+      "dataset": "CliniFact",
+      "text_sha256": "3182bcc36dfd015cf9779577814d3300e2c36cf5c44f6f92ae26c95c67f24d84",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H059": {
+      "item_id": "NLI4CT-P/14f624a0fdb1",
+      "dataset": "NLI4CT-P",
+      "text_sha256": "14f624a0fdb1a9f95b6a6d9f181214161af6921aa3f8ba5f539adfd6792884c3",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H060": {
+      "item_id": "BioRED/a326e51aeb89",
+      "dataset": "BioRED",
+      "text_sha256": "a326e51aeb89392e5f3de8d50d167acc9ad728e46354b6f8d725971e7c621077",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H061": {
+      "item_id": "CliniFact/5aea69549a0f",
+      "dataset": "CliniFact",
+      "text_sha256": "5aea69549a0f20059d372dd9aeec8979b41116c794d04ce6f2ef0c7c82522eee",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H062": {
+      "item_id": "BioRED/62e733f308b1",
+      "dataset": "BioRED",
+      "text_sha256": "62e733f308b1c7447afa4ce99ecfd4bdc18e5bfc5f17bc7177ac60bc6a3f19c5",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H063": {
+      "item_id": "CliniFact/23ad8b678977",
+      "dataset": "CliniFact",
+      "text_sha256": "23ad8b678977ff07bb2c4cfc10dfd2dec065f7ea094fc27e47302f83403a6860",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H064": {
+      "item_id": "HealthFC/7e65ed89f66b",
+      "dataset": "HealthFC",
+      "text_sha256": "7e65ed89f66b6ddc28a9dec7d86b361f236c31771b4146a2ba129500f8c251e7",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H065": {
+      "item_id": "HealthFC/660a7c318d80",
+      "dataset": "HealthFC",
+      "text_sha256": "660a7c318d805aa2058d60cc6f15c7f5f29d973787fa96dd013a3c4a21633bec",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H066": {
+      "item_id": "NLI4CT-P/e6f23f4ea3b9",
+      "dataset": "NLI4CT-P",
+      "text_sha256": "e6f23f4ea3b99cc5426d7eae1846c57d6eebe0e49a15da187841a3c4c9e0a28b",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H067": {
+      "item_id": "NLI4CT-P/be59afb155f7",
+      "dataset": "NLI4CT-P",
+      "text_sha256": "be59afb155f797e42c53024973a1b5c5ac4c05cf3d9e1cb157fcc7799f0f5629",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H068": {
+      "item_id": "NLI4CT-P/4b4db3f133ad",
+      "dataset": "NLI4CT-P",
+      "text_sha256": "4b4db3f133ada1e4bf97ef5e3d01e44be3859dbf6061357628686ee30fd8986c",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H069": {
+      "item_id": "SciERC/6e98d192735f",
+      "dataset": "SciERC",
+      "text_sha256": "6e98d192735fc6654f98b148615c39632ba3f47a424c829777c95529fbf1ee04",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H070": {
+      "item_id": "CliniFact/0aca80d96e94",
+      "dataset": "CliniFact",
+      "text_sha256": "0aca80d96e945077b8ebff56a4a760e794f53d1cbd4100d2221cf1c139c58e84",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H071": {
+      "item_id": "BioRED/7753ba936812",
+      "dataset": "BioRED",
+      "text_sha256": "7753ba936812a1d82103e9ba01521c41f5929dd94efb7a8f4add5becf1c26eaa",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H072": {
+      "item_id": "CliniFact/d9eeb3e75b4d",
+      "dataset": "CliniFact",
+      "text_sha256": "d9eeb3e75b4d8a87d118bcef9b0d8515345e5564b50649b5f6005b73309440d3",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H073": {
+      "item_id": "NLI4CT-P/4ef01b01394f",
+      "dataset": "NLI4CT-P",
+      "text_sha256": "4ef01b01394fc47dfe3cbc5473b0545c1bf8c985390c11cc66b43e007ea1a6a5",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H074": {
+      "item_id": "SciERC/7d5e2a43a0f5",
+      "dataset": "SciERC",
+      "text_sha256": "7d5e2a43a0f55e4a8ac830cfb6debf644aed457be52c8fbbc3c2a1857329de8a",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H075": {
+      "item_id": "SciERC/64b62f863b2a",
+      "dataset": "SciERC",
+      "text_sha256": "64b62f863b2ac27a5b0297623866adb72cfd1bbb347480eb722ae831bb5f9c8d",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H076": {
+      "item_id": "BioRED/7753ba936812",
+      "dataset": "BioRED",
+      "text_sha256": "7753ba936812a1d82103e9ba01521c41f5929dd94efb7a8f4add5becf1c26eaa",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H077": {
+      "item_id": "CliniFact/c4934e14db0c",
+      "dataset": "CliniFact",
+      "text_sha256": "c4934e14db0c4486040f16bed509e9ec2e210f870cc984bb2d047dc37c92c830",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H078": {
+      "item_id": "BioRED/22543c1e6625",
+      "dataset": "BioRED",
+      "text_sha256": "22543c1e6625588ed6fb9f34caf4075afb64a39d2264aba5654d515ccce9bafb",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H079": {
+      "item_id": "HealthFC/451bad709890",
+      "dataset": "HealthFC",
+      "text_sha256": "451bad70989018ce143c6c8e1d53647c324d43ddbb1a2447eb01dfea612dd0c0",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H080": {
+      "item_id": "CliniFact/d9eeb3e75b4d",
+      "dataset": "CliniFact",
+      "text_sha256": "d9eeb3e75b4d8a87d118bcef9b0d8515345e5564b50649b5f6005b73309440d3",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H081": {
+      "item_id": "HealthFC/f3fbfcbbbd12",
+      "dataset": "HealthFC",
+      "text_sha256": "f3fbfcbbbd12655f040f13e4d7e563a5a740427987a0be119277e99b2fa99521",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H082": {
+      "item_id": "CliniFact/86e541e37ab7",
+      "dataset": "CliniFact",
+      "text_sha256": "86e541e37ab71f833123453885500e615ac53dc0d8ea78762e1dde647bb32f15",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H083": {
+      "item_id": "BioRED/876cd91bc35a",
+      "dataset": "BioRED",
+      "text_sha256": "876cd91bc35a9b1e77bf75e242a05ded910ea69dac1e8ebbed610b5269dca489",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H084": {
+      "item_id": "CliniFact/5aea69549a0f",
+      "dataset": "CliniFact",
+      "text_sha256": "5aea69549a0f20059d372dd9aeec8979b41116c794d04ce6f2ef0c7c82522eee",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H085": {
+      "item_id": "NLI4CT-P/ecc29e0d82a6",
+      "dataset": "NLI4CT-P",
+      "text_sha256": "ecc29e0d82a6cb890db1d3796fa03a2cdc59244e36f6c10ae331304e85895081",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H086": {
+      "item_id": "SciERC/914baa90f150",
+      "dataset": "SciERC",
+      "text_sha256": "914baa90f1508f358f9397f338707cef2370325161c09c2a6258fe4aa37e3da5",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H087": {
+      "item_id": "NLI4CT-P/4bbb4241bfc1",
+      "dataset": "NLI4CT-P",
+      "text_sha256": "4bbb4241bfc1b6df1e144b18876396961f6b01a776b138b274002af5b479ddb5",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H088": {
+      "item_id": "HealthFC/7e65ed89f66b",
+      "dataset": "HealthFC",
+      "text_sha256": "7e65ed89f66b6ddc28a9dec7d86b361f236c31771b4146a2ba129500f8c251e7",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H089": {
+      "item_id": "HealthFC/7e7d56c4bf49",
+      "dataset": "HealthFC",
+      "text_sha256": "7e7d56c4bf49f6f84ba535e286a921826eede585ee005aadbdcb01ae4c8d927f",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H090": {
+      "item_id": "SciERC/95ad6d912150",
+      "dataset": "SciERC",
+      "text_sha256": "95ad6d912150e37a748ec43c68f33f55cd1db90d24d54d981fc43b06ba5c4bdd",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H091": {
+      "item_id": "NLI4CT-P/14f624a0fdb1",
+      "dataset": "NLI4CT-P",
+      "text_sha256": "14f624a0fdb1a9f95b6a6d9f181214161af6921aa3f8ba5f539adfd6792884c3",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H092": {
+      "item_id": "SciERC/26c653fe443f",
+      "dataset": "SciERC",
+      "text_sha256": "26c653fe443f05caed10d0cae6750021ca02287f02d3e9295b265ab8c64f1490",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H093": {
+      "item_id": "BioRED/bef914ab0c63",
+      "dataset": "BioRED",
+      "text_sha256": "bef914ab0c631533a8e03a0a0f72d68cd602571ed3c6fcd5aedeb6ad6ef49acb",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H094": {
+      "item_id": "CliniFact/a1ae53f0698e",
+      "dataset": "CliniFact",
+      "text_sha256": "a1ae53f0698e22771f03a1d588178b793fcd495b191eeb4ef329bc27809a13da",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H095": {
+      "item_id": "NLI4CT-P/ac7181fe0f8f",
+      "dataset": "NLI4CT-P",
+      "text_sha256": "ac7181fe0f8f1058b0e05ee4610bdc2a03925a2df89622a7046c0547ae614270",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H096": {
+      "item_id": "NLI4CT-P/0680ffb27810",
+      "dataset": "NLI4CT-P",
+      "text_sha256": "0680ffb27810a41fcc2ffcba8aefff814f5e2a941fcc1a30bcf2e41d2750ab81",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H097": {
+      "item_id": "BioRED/d2c162d047ce",
+      "dataset": "BioRED",
+      "text_sha256": "d2c162d047ce9cfef96ad500240e4a27d3a5b326d021b33e596878e7eb1eb2dc",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H098": {
+      "item_id": "BioRED/22543c1e6625",
+      "dataset": "BioRED",
+      "text_sha256": "22543c1e6625588ed6fb9f34caf4075afb64a39d2264aba5654d515ccce9bafb",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H099": {
+      "item_id": "CliniFact/e12d06e49be7",
+      "dataset": "CliniFact",
+      "text_sha256": "e12d06e49be749fc90c4109f9a08a853c7b88400ba537aec65437b7d8857eb2b",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H100": {
+      "item_id": "NLI4CT-P/509f1e69b611",
+      "dataset": "NLI4CT-P",
+      "text_sha256": "509f1e69b61128e51e2baff3fa937790e9c8eec450f27c738eb292442345749c",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H101": {
+      "item_id": "SciERC/6e98d192735f",
+      "dataset": "SciERC",
+      "text_sha256": "6e98d192735fc6654f98b148615c39632ba3f47a424c829777c95529fbf1ee04",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H102": {
+      "item_id": "SciERC/b8b2e05f6a87",
+      "dataset": "SciERC",
+      "text_sha256": "b8b2e05f6a87acca7e984641840deb4dac452c9367c2534e101292e07578324e",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H103": {
+      "item_id": "CliniFact/83915a338c34",
+      "dataset": "CliniFact",
+      "text_sha256": "83915a338c340253aba9641d637348f4ed8c7f9b91a01f0b544fa59615b4f3e0",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H104": {
+      "item_id": "HealthFC/05b9d476b952",
+      "dataset": "HealthFC",
+      "text_sha256": "05b9d476b9526dccac15d2456de3955572be87113330a665b33308300bfacbac",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H105": {
+      "item_id": "SciERC/c015ff3d9161",
+      "dataset": "SciERC",
+      "text_sha256": "c015ff3d91613c7260211b5de54a0401783a39abe6fc3113dd3dbc4ee3f1d032",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H106": {
+      "item_id": "CliniFact/aec38c634933",
+      "dataset": "CliniFact",
+      "text_sha256": "aec38c634933b2882db38c358822f3a0bee604a5ce506cb5e488cc9aaeac1442",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H107": {
+      "item_id": "HealthFC/9c7dd4112bdb",
+      "dataset": "HealthFC",
+      "text_sha256": "9c7dd4112bdb9161d2d45b5c67b795c80763c48190aeb685b763613597622c69",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H108": {
+      "item_id": "BioRED/87d46dbbe91b",
+      "dataset": "BioRED",
+      "text_sha256": "87d46dbbe91ba932204c6297739f60d3a3763d035d4cc9d3ca5be3158ce48645",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H109": {
+      "item_id": "SciERC/eef615a297ed",
+      "dataset": "SciERC",
+      "text_sha256": "eef615a297edd5cf79400ea2c807d3eacdc36ea2430ef49c8f1c9e474a0f4b9a",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H110": {
+      "item_id": "SciERC/7d5e2a43a0f5",
+      "dataset": "SciERC",
+      "text_sha256": "7d5e2a43a0f55e4a8ac830cfb6debf644aed457be52c8fbbc3c2a1857329de8a",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H111": {
+      "item_id": "CliniFact/3182bcc36dfd",
+      "dataset": "CliniFact",
+      "text_sha256": "3182bcc36dfd015cf9779577814d3300e2c36cf5c44f6f92ae26c95c67f24d84",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H112": {
+      "item_id": "CliniFact/23ad8b678977",
+      "dataset": "CliniFact",
+      "text_sha256": "23ad8b678977ff07bb2c4cfc10dfd2dec065f7ea094fc27e47302f83403a6860",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H113": {
+      "item_id": "BioRED/8eb13be36d4d",
+      "dataset": "BioRED",
+      "text_sha256": "8eb13be36d4da29016c27d44836c770eee2c671beed6b0a48476e3fea519353e",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H114": {
+      "item_id": "HealthFC/87ec538fc7b3",
+      "dataset": "HealthFC",
+      "text_sha256": "87ec538fc7b301d69964603b99531bcefb2eeaab9a054b1e877a228487848751",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H115": {
+      "item_id": "NLI4CT-P/4b4db3f133ad",
+      "dataset": "NLI4CT-P",
+      "text_sha256": "4b4db3f133ada1e4bf97ef5e3d01e44be3859dbf6061357628686ee30fd8986c",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H116": {
+      "item_id": "HealthFC/05a847eaf191",
+      "dataset": "HealthFC",
+      "text_sha256": "05a847eaf191fba76ae99d04dc0e522dcbe38af86b7e9da09a2eba25472c8bb9",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H117": {
+      "item_id": "HealthFC/e1785dc706d9",
+      "dataset": "HealthFC",
+      "text_sha256": "e1785dc706d9b6ac38a4deff36332d79330dfa6bb5404922358e77ca647bf087",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H118": {
+      "item_id": "BioRED/b11f15ff124a",
+      "dataset": "BioRED",
+      "text_sha256": "b11f15ff124ad22b28f2676c7a0668ca62ba3130d43cd2d8ab16af206981b278",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H119": {
+      "item_id": "HealthFC/a73c543a2e91",
+      "dataset": "HealthFC",
+      "text_sha256": "a73c543a2e916eb28ce2a0de2d4fa1857233688ca17dc7e4c7605b8ba2c7af15",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H120": {
+      "item_id": "BioRED/a326e51aeb89",
+      "dataset": "BioRED",
+      "text_sha256": "a326e51aeb89392e5f3de8d50d167acc9ad728e46354b6f8d725971e7c621077",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H121": {
+      "item_id": "NLI4CT-P/ac7181fe0f8f",
+      "dataset": "NLI4CT-P",
+      "text_sha256": "ac7181fe0f8f1058b0e05ee4610bdc2a03925a2df89622a7046c0547ae614270",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H122": {
+      "item_id": "BioRED/62e733f308b1",
+      "dataset": "BioRED",
+      "text_sha256": "62e733f308b1c7447afa4ce99ecfd4bdc18e5bfc5f17bc7177ac60bc6a3f19c5",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H123": {
+      "item_id": "BioRED/10a7ea841872",
+      "dataset": "BioRED",
+      "text_sha256": "10a7ea8418721f244876d91b777e9ef3d689096a98348d0e1113720db7c3a323",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H124": {
+      "item_id": "BioRED/10a7ea841872",
+      "dataset": "BioRED",
+      "text_sha256": "10a7ea8418721f244876d91b777e9ef3d689096a98348d0e1113720db7c3a323",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H125": {
+      "item_id": "SciERC/1af4d96f9ebe",
+      "dataset": "SciERC",
+      "text_sha256": "1af4d96f9ebebc5dea370720f97dc5b03bee79b54fbd2819f0bb483abae75342",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H126": {
+      "item_id": "CliniFact/e12d06e49be7",
+      "dataset": "CliniFact",
+      "text_sha256": "e12d06e49be749fc90c4109f9a08a853c7b88400ba537aec65437b7d8857eb2b",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H127": {
+      "item_id": "BioRED/87d46dbbe91b",
+      "dataset": "BioRED",
+      "text_sha256": "87d46dbbe91ba932204c6297739f60d3a3763d035d4cc9d3ca5be3158ce48645",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H128": {
+      "item_id": "SciERC/c15d348ce206",
+      "dataset": "SciERC",
+      "text_sha256": "c15d348ce2068ec6201331b7c123e77b489dd6fd2ca0e0ea72daaec612834680",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H129": {
+      "item_id": "SciERC/1ddca166f52d",
+      "dataset": "SciERC",
+      "text_sha256": "1ddca166f52d377e92c3d9177e672a38c55fe5fee41e8c2b8d4a9821ddf425e4",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H130": {
+      "item_id": "BioRED/2d9d680e7a53",
+      "dataset": "BioRED",
+      "text_sha256": "2d9d680e7a53d3ff50831b849eae9b04eb57286e52ea3fc0583ffcda37614bb9",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H131": {
+      "item_id": "BioRED/7163fdf2d3cf",
+      "dataset": "BioRED",
+      "text_sha256": "7163fdf2d3cf57ee90294b0593a9be15245667ed8021264fdb69b0033e14a003",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H132": {
+      "item_id": "HealthFC/87ec538fc7b3",
+      "dataset": "HealthFC",
+      "text_sha256": "87ec538fc7b301d69964603b99531bcefb2eeaab9a054b1e877a228487848751",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H133": {
+      "item_id": "NLI4CT-P/4bbb4241bfc1",
+      "dataset": "NLI4CT-P",
+      "text_sha256": "4bbb4241bfc1b6df1e144b18876396961f6b01a776b138b274002af5b479ddb5",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H134": {
+      "item_id": "SciERC/b8b2e05f6a87",
+      "dataset": "SciERC",
+      "text_sha256": "b8b2e05f6a87acca7e984641840deb4dac452c9367c2534e101292e07578324e",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H135": {
+      "item_id": "SciERC/eef615a297ed",
+      "dataset": "SciERC",
+      "text_sha256": "eef615a297edd5cf79400ea2c807d3eacdc36ea2430ef49c8f1c9e474a0f4b9a",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H136": {
+      "item_id": "CliniFact/aacd2e658a02",
+      "dataset": "CliniFact",
+      "text_sha256": "aacd2e658a022535513aad85fbb69930bd4c6a2d74bcb3f048c53b330b602951",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H137": {
+      "item_id": "HealthFC/2e42f8ec4cbc",
+      "dataset": "HealthFC",
+      "text_sha256": "2e42f8ec4cbcc93cc26298446a2d0153e56488ca7e6a2d74d285054426427a09",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H138": {
+      "item_id": "BioRED/3974f530365b",
+      "dataset": "BioRED",
+      "text_sha256": "3974f530365b88867064b87b734c162d56ea84fbb354b7aa198f3c4727235ee5",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H139": {
+      "item_id": "NLI4CT-P/be59afb155f7",
+      "dataset": "NLI4CT-P",
+      "text_sha256": "be59afb155f797e42c53024973a1b5c5ac4c05cf3d9e1cb157fcc7799f0f5629",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H140": {
+      "item_id": "HealthFC/9bbb518a06aa",
+      "dataset": "HealthFC",
+      "text_sha256": "9bbb518a06aa9a6581e312d57291ba4a4cbad8a19c2c44af3b80d7621a253ccb",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H141": {
+      "item_id": "HealthFC/e1785dc706d9",
+      "dataset": "HealthFC",
+      "text_sha256": "e1785dc706d9b6ac38a4deff36332d79330dfa6bb5404922358e77ca647bf087",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H142": {
+      "item_id": "SciERC/c015ff3d9161",
+      "dataset": "SciERC",
+      "text_sha256": "c015ff3d91613c7260211b5de54a0401783a39abe6fc3113dd3dbc4ee3f1d032",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H143": {
+      "item_id": "BioRED/8eb13be36d4d",
+      "dataset": "BioRED",
+      "text_sha256": "8eb13be36d4da29016c27d44836c770eee2c671beed6b0a48476e3fea519353e",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H144": {
+      "item_id": "BioRED/26f8e64a8059",
+      "dataset": "BioRED",
+      "text_sha256": "26f8e64a80597d52b19b6fddbf0c8a822ee00ac495e403202f26aff1108611c0",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H145": {
+      "item_id": "CliniFact/dc2eda7dadf1",
+      "dataset": "CliniFact",
+      "text_sha256": "dc2eda7dadf1474c1ec12ac85a921c08a8c52a7d8d0b0f3b5170b72cd3dca041",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H146": {
+      "item_id": "CliniFact/86e541e37ab7",
+      "dataset": "CliniFact",
+      "text_sha256": "86e541e37ab71f833123453885500e615ac53dc0d8ea78762e1dde647bb32f15",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H147": {
+      "item_id": "HealthFC/451bad709890",
+      "dataset": "HealthFC",
+      "text_sha256": "451bad70989018ce143c6c8e1d53647c324d43ddbb1a2447eb01dfea612dd0c0",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H148": {
+      "item_id": "BioRED/e6f13040bebb",
+      "dataset": "BioRED",
+      "text_sha256": "e6f13040bebb9327d0999e3d175f71175871223010ab811f0fe1bc716a5bceb3",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H149": {
+      "item_id": "NLI4CT-P/3635b563e0f4",
+      "dataset": "NLI4CT-P",
+      "text_sha256": "3635b563e0f492c46491803196e63e30b7ff088fb8142bb23cba8ee5c2f24c4b",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H150": {
+      "item_id": "SciERC/2457a5556829",
+      "dataset": "SciERC",
+      "text_sha256": "2457a55568294423788997fa9ae86ed7bd1d4b820eab827bcce24298c795da62",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H151": {
+      "item_id": "BioRED/a3d3dfc523fe",
+      "dataset": "BioRED",
+      "text_sha256": "a3d3dfc523fe54c68bc38b23b531a1061e45db8787f552a56e24ac358f15810f",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H152": {
+      "item_id": "HealthFC/05b9d476b952",
+      "dataset": "HealthFC",
+      "text_sha256": "05b9d476b9526dccac15d2456de3955572be87113330a665b33308300bfacbac",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H153": {
+      "item_id": "CliniFact/0aca80d96e94",
+      "dataset": "CliniFact",
+      "text_sha256": "0aca80d96e945077b8ebff56a4a760e794f53d1cbd4100d2221cf1c139c58e84",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H154": {
+      "item_id": "HealthFC/2e42f8ec4cbc",
+      "dataset": "HealthFC",
+      "text_sha256": "2e42f8ec4cbcc93cc26298446a2d0153e56488ca7e6a2d74d285054426427a09",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H155": {
+      "item_id": "HealthFC/f3fbfcbbbd12",
+      "dataset": "HealthFC",
+      "text_sha256": "f3fbfcbbbd12655f040f13e4d7e563a5a740427987a0be119277e99b2fa99521",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H156": {
+      "item_id": "SciERC/d44ec658fe09",
+      "dataset": "SciERC",
+      "text_sha256": "d44ec658fe09b1335b8faf1ad0c1e7d25d380e5da078ec3f97c48a2ccd307c97",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H157": {
+      "item_id": "NLI4CT-P/278b9556bf30",
+      "dataset": "NLI4CT-P",
+      "text_sha256": "278b9556bf30a284db0c5f9f30cf92ea49835f7e373106ff26b11418c14180fd",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H158": {
+      "item_id": "CliniFact/61ddf0f034b4",
+      "dataset": "CliniFact",
+      "text_sha256": "61ddf0f034b47662b64a81068259643742d057940c02ff43351c61f1937200d0",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H159": {
+      "item_id": "CliniFact/dde4264587a5",
+      "dataset": "CliniFact",
+      "text_sha256": "dde4264587a5517b4e0fe917fabddd69610e705765882de06aece2cbaadcf353",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H160": {
+      "item_id": "CliniFact/c4934e14db0c",
+      "dataset": "CliniFact",
+      "text_sha256": "c4934e14db0c4486040f16bed509e9ec2e210f870cc984bb2d047dc37c92c830",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H161": {
+      "item_id": "SciERC/ea461cee59c8",
+      "dataset": "SciERC",
+      "text_sha256": "ea461cee59c8ee2f4d887e69ecfe770ca09787f12c6967568dbe1943f3486452",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H162": {
+      "item_id": "SciERC/1af4d96f9ebe",
+      "dataset": "SciERC",
+      "text_sha256": "1af4d96f9ebebc5dea370720f97dc5b03bee79b54fbd2819f0bb483abae75342",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H163": {
+      "item_id": "CliniFact/dde4264587a5",
+      "dataset": "CliniFact",
+      "text_sha256": "dde4264587a5517b4e0fe917fabddd69610e705765882de06aece2cbaadcf353",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H164": {
+      "item_id": "SciERC/1ddca166f52d",
+      "dataset": "SciERC",
+      "text_sha256": "1ddca166f52d377e92c3d9177e672a38c55fe5fee41e8c2b8d4a9821ddf425e4",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H165": {
+      "item_id": "CliniFact/9afc2cc2fc55",
+      "dataset": "CliniFact",
+      "text_sha256": "9afc2cc2fc551ffe384cf8bbb1e4059947d2ca91ae2b7c6b2a7d51e7b7756582",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H166": {
+      "item_id": "BioRED/7163fdf2d3cf",
+      "dataset": "BioRED",
+      "text_sha256": "7163fdf2d3cf57ee90294b0593a9be15245667ed8021264fdb69b0033e14a003",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H167": {
+      "item_id": "SciERC/8c37f9f1249b",
+      "dataset": "SciERC",
+      "text_sha256": "8c37f9f1249ba71550c4fd874a21e4eec7dd1aefc0f198ed260977f16b07647b",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H168": {
+      "item_id": "HealthFC/58aa0df30a50",
+      "dataset": "HealthFC",
+      "text_sha256": "58aa0df30a5003add00c51e8fa66a8f4c06cce0e138d3c86cfb2e1f0b681ae60",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H169": {
+      "item_id": "BioRED/f15ad1acc4c5",
+      "dataset": "BioRED",
+      "text_sha256": "f15ad1acc4c590faa213fb3717f039e4e4dba40e5f78ba118bc5da8e513d365d",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H170": {
+      "item_id": "BioRED/1788bc310116",
+      "dataset": "BioRED",
+      "text_sha256": "1788bc31011654c84b7be639687850cf33ae78cd354a4245920f36f8d5884135",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H171": {
+      "item_id": "HealthFC/8ec0ef1327f3",
+      "dataset": "HealthFC",
+      "text_sha256": "8ec0ef1327f347dfaf7f0bb0e8350ab20fbdcca65acc0418f7912e89d87b486a",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H172": {
+      "item_id": "NLI4CT-P/ac9388b7b4f1",
+      "dataset": "NLI4CT-P",
+      "text_sha256": "ac9388b7b4f1c5935958589d89c626530ae7eb7710219e55b682032addb54193",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H173": {
+      "item_id": "BioRED/b88f888eab81",
+      "dataset": "BioRED",
+      "text_sha256": "b88f888eab810b4f72c916370c1fa6ac0f3bf43b6d2bb3219aa6544ca3a7af08",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H174": {
+      "item_id": "NLI4CT-P/245d91703fd7",
+      "dataset": "NLI4CT-P",
+      "text_sha256": "245d91703fd70e6f14eb7e13493ad13fd1e5de43a4cdb7d3ef625b741a5ede6c",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H175": {
+      "item_id": "CliniFact/6569b3ff3da8",
+      "dataset": "CliniFact",
+      "text_sha256": "6569b3ff3da8bc21e2de5b705f10fb3a0b0644f51fabd85e7e9901f33380bfbe",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H176": {
+      "item_id": "HealthFC/7e7d56c4bf49",
+      "dataset": "HealthFC",
+      "text_sha256": "7e7d56c4bf49f6f84ba535e286a921826eede585ee005aadbdcb01ae4c8d927f",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H177": {
+      "item_id": "SciERC/673fa7b92c4f",
+      "dataset": "SciERC",
+      "text_sha256": "673fa7b92c4fa995458c1a402a0c2634b47fbf59f4b5b941888726a0461c3c1b",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H178": {
+      "item_id": "CliniFact/28afda01bf6d",
+      "dataset": "CliniFact",
+      "text_sha256": "28afda01bf6df42747b2a544dc75333572c3c7005013564ac2a5e06fb46ec738",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H179": {
+      "item_id": "HealthFC/9677f76de82b",
+      "dataset": "HealthFC",
+      "text_sha256": "9677f76de82b422b378674c4f22e7c3d8ee9e4f02a60f715001af7b956233844",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H180": {
+      "item_id": "SciERC/8c37f9f1249b",
+      "dataset": "SciERC",
+      "text_sha256": "8c37f9f1249ba71550c4fd874a21e4eec7dd1aefc0f198ed260977f16b07647b",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H181": {
+      "item_id": "NLI4CT-P/925581be678b",
+      "dataset": "NLI4CT-P",
+      "text_sha256": "925581be678b8bd6eebef39238502d3bfed5e0c10efe3b660bd1cbd84b63cc71",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H182": {
+      "item_id": "HealthFC/9677f76de82b",
+      "dataset": "HealthFC",
+      "text_sha256": "9677f76de82b422b378674c4f22e7c3d8ee9e4f02a60f715001af7b956233844",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H183": {
+      "item_id": "NLI4CT-P/ecc29e0d82a6",
+      "dataset": "NLI4CT-P",
+      "text_sha256": "ecc29e0d82a6cb890db1d3796fa03a2cdc59244e36f6c10ae331304e85895081",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H184": {
+      "item_id": "SciERC/9ab6f9d1ce20",
+      "dataset": "SciERC",
+      "text_sha256": "9ab6f9d1ce200e433db4aa08145d76fe607600e929aec50770c83c4b60cb85aa",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H185": {
+      "item_id": "HealthFC/a73c543a2e91",
+      "dataset": "HealthFC",
+      "text_sha256": "a73c543a2e916eb28ce2a0de2d4fa1857233688ca17dc7e4c7605b8ba2c7af15",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H186": {
+      "item_id": "CliniFact/dc2eda7dadf1",
+      "dataset": "CliniFact",
+      "text_sha256": "dc2eda7dadf1474c1ec12ac85a921c08a8c52a7d8d0b0f3b5170b72cd3dca041",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H187": {
+      "item_id": "CliniFact/61ddf0f034b4",
+      "dataset": "CliniFact",
+      "text_sha256": "61ddf0f034b47662b64a81068259643742d057940c02ff43351c61f1937200d0",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H188": {
+      "item_id": "NLI4CT-P/7188166b1c42",
+      "dataset": "NLI4CT-P",
+      "text_sha256": "7188166b1c42e781779043992ddf01bbea40dac9ad3f5b52909961b9c931ab04",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H189": {
+      "item_id": "BioRED/e6f13040bebb",
+      "dataset": "BioRED",
+      "text_sha256": "e6f13040bebb9327d0999e3d175f71175871223010ab811f0fe1bc716a5bceb3",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H190": {
+      "item_id": "NLI4CT-P/3635b563e0f4",
+      "dataset": "NLI4CT-P",
+      "text_sha256": "3635b563e0f492c46491803196e63e30b7ff088fb8142bb23cba8ee5c2f24c4b",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H191": {
+      "item_id": "SciERC/81198182e49a",
+      "dataset": "SciERC",
+      "text_sha256": "81198182e49aa1fef4e71cca5fb780cad6ae78cca9c8215886b340cc01d7e5d0",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H192": {
+      "item_id": "CliniFact/a1ae53f0698e",
+      "dataset": "CliniFact",
+      "text_sha256": "a1ae53f0698e22771f03a1d588178b793fcd495b191eeb4ef329bc27809a13da",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H193": {
+      "item_id": "HealthFC/35e1b7fe68da",
+      "dataset": "HealthFC",
+      "text_sha256": "35e1b7fe68da062c2923c7baa3d379e83767a786b6e47de7b30948663367e5b3",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H194": {
+      "item_id": "HealthFC/05a847eaf191",
+      "dataset": "HealthFC",
+      "text_sha256": "05a847eaf191fba76ae99d04dc0e522dcbe38af86b7e9da09a2eba25472c8bb9",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H195": {
+      "item_id": "NLI4CT-P/e6f23f4ea3b9",
+      "dataset": "NLI4CT-P",
+      "text_sha256": "e6f23f4ea3b99cc5426d7eae1846c57d6eebe0e49a15da187841a3c4c9e0a28b",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H196": {
+      "item_id": "HealthFC/8ec0ef1327f3",
+      "dataset": "HealthFC",
+      "text_sha256": "8ec0ef1327f347dfaf7f0bb0e8350ab20fbdcca65acc0418f7912e89d87b486a",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H197": {
+      "item_id": "CliniFact/28afda01bf6d",
+      "dataset": "CliniFact",
+      "text_sha256": "28afda01bf6df42747b2a544dc75333572c3c7005013564ac2a5e06fb46ec738",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H198": {
+      "item_id": "SciERC/fcc38dc3e9d7",
+      "dataset": "SciERC",
+      "text_sha256": "fcc38dc3e9d7db49c85d9f322e4f599d245a33485707b521d3b89e313a67bb9a",
+      "blind_model_slot": "model_slot_b"
+    },
+    "H199": {
+      "item_id": "BioRED/a3d3dfc523fe",
+      "dataset": "BioRED",
+      "text_sha256": "a3d3dfc523fe54c68bc38b23b531a1061e45db8787f552a56e24ac358f15810f",
+      "blind_model_slot": "model_slot_a"
+    },
+    "H200": {
+      "item_id": "HealthFC/bb4396941e0d",
+      "dataset": "HealthFC",
+      "text_sha256": "bb4396941e0dc24d19d5230cc5f841b846e2410424ac993fb952b99a4f549abc",
+      "blind_model_slot": "model_slot_a"
+    }
+  }
+}

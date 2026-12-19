@@ -1,0 +1,27 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+*.tmp
+.pytest_cache/
+.venv/
+.env
+*.env
+.env.*
+
+# External third-party corpora & generated text splits (must be fetched locally)
+code/reproduction/data/raw/
+code/reproduction/data/five_dataset_samples.json
+code/reproduction/data/plos_one/dev_15.json
+code/reproduction/data/plos_one/dev_15.jsonl
+code/reproduction/data/plos_one/smoke_20.json
+code/reproduction/data/plos_one/smoke_20.jsonl
+code/reproduction/data/plos_one/eval_250.json
+code/reproduction/data/plos_one/eval_250.jsonl
+code/reproduction/data/plos_one/human_100_annotator1.csv
+code/reproduction/data/plos_one/human_100_annotator2.csv
+code/reproduction/figures/
+code/reproduction/outputs/
+outputs/eval_250/
+outputs/eval_250_qwen38_27b/
+outputs/smoke_20/

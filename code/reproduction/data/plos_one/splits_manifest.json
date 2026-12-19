@@ -1,0 +1,257 @@
+{
+  "seed": 202603,
+  "filter_spec": {
+    "min_len": 30,
+    "max_len": 360,
+    "min_boundaries": 2,
+    "max_boundaries": 8,
+    "min_event_atoms": 1,
+    "dedup": "global_normalized_lowercase_whitespace",
+    "active_atoms": [
+      "AFFECTS",
+      "CAUSES",
+      "CONDITIONAL",
+      "COUNTERFACT",
+      "FACT",
+      "HAS_AGENT",
+      "HAS_THEME",
+      "INHIBITS",
+      "NEG",
+      "POSSIBLE",
+      "PROBABLE",
+      "STIMULATES",
+      "TREATS"
+    ],
+    "inactive_atoms": [
+      "ASSOCIATED_WITH",
+      "SAME_PRED"
+    ]
+  },
+  "raw_files": {
+    "BioRED": {
+      "path": "code/reproduction/data/raw/biored.zip",
+      "bytes": 2191684,
+      "sha256": "c3032230bd89d22a0923d0df6ae943bc8ea37fba7e42dafa7a8dec21bac02d47"
+    },
+    "SciERC": {
+      "path": "code/reproduction/data/raw/scierc.jsonl",
+      "bytes": 720664,
+      "sha256": "04970819bd215fce8c60b3a64fccca15388b49eab2010bdc5f6d322b463568c3"
+    },
+    "HealthFC": {
+      "path": "code/reproduction/data/raw/healthfc.csv",
+      "bytes": 1463876,
+      "sha256": "6b832bd2a73af47f7a8d9dcd3c307defa962cff3746c26b33866170a406721c8"
+    },
+    "NLI4CT-P": {
+      "path": "code/reproduction/data/raw/nli4ct.parquet",
+      "bytes": 4125042,
+      "sha256": "bb70afde7f16709a465c0b6567d9ec3bbc0765a5f59ae42d644a47d3c42e83e1"
+    },
+    "CliniFact": {
+      "path": "code/reproduction/data/raw/clinicfact.csv",
+      "bytes": 1262625,
+      "sha256": "d935566ee0b025b5fe793cb57c56228e1a6939440713312d3d5a3e0acdb4671e"
+    }
+  },
+  "pool_stats": {
+    "BioRED": {
+      "raw_candidate_sentences": 4274,
+      "clean_single_sentences_dedup": 4154,
+      "event_hit_sentences": 1102,
+      "gt8_boundaries_dropped": 17,
+      "lt2_boundaries_dropped": 0,
+      "inactive_atom_dropped": 0,
+      "eligible_pool_total": 1085,
+      "eligible_repeat_atom_count": 146
+    },
+    "SciERC": {
+      "raw_candidate_sentences": 1861,
+      "clean_single_sentences_dedup": 1820,
+      "event_hit_sentences": 88,
+      "gt8_boundaries_dropped": 0,
+      "lt2_boundaries_dropped": 0,
+      "inactive_atom_dropped": 0,
+      "eligible_pool_total": 88,
+      "eligible_repeat_atom_count": 6
+    },
+    "HealthFC": {
+      "raw_candidate_sentences": 1897,
+      "clean_single_sentences_dedup": 1561,
+      "event_hit_sentences": 424,
+      "gt8_boundaries_dropped": 2,
+      "lt2_boundaries_dropped": 0,
+      "inactive_atom_dropped": 0,
+      "eligible_pool_total": 422,
+      "eligible_repeat_atom_count": 48
+    },
+    "NLI4CT-P": {
+      "raw_candidate_sentences": 1700,
+      "clean_single_sentences_dedup": 1214,
+      "event_hit_sentences": 131,
+      "gt8_boundaries_dropped": 3,
+      "lt2_boundaries_dropped": 0,
+      "inactive_atom_dropped": 0,
+      "eligible_pool_total": 128,
+      "eligible_repeat_atom_count": 11
+    },
+    "CliniFact": {
+      "raw_candidate_sentences": 4183,
+      "clean_single_sentences_dedup": 3729,
+      "event_hit_sentences": 975,
+      "gt8_boundaries_dropped": 22,
+      "lt2_boundaries_dropped": 0,
+      "inactive_atom_dropped": 0,
+      "eligible_pool_total": 953,
+      "eligible_repeat_atom_count": 153
+    }
+  },
+  "splits": {
+    "dev_15": {
+      "total": 15,
+      "repeat_atom_count": 3,
+      "by_dataset": {
+        "BioRED": {
+          "total": 3,
+          "repeat_atom_count": 1
+        },
+        "SciERC": {
+          "total": 3,
+          "repeat_atom_count": 0
+        },
+        "HealthFC": {
+          "total": 3,
+          "repeat_atom_count": 1
+        },
+        "NLI4CT-P": {
+          "total": 3,
+          "repeat_atom_count": 0
+        },
+        "CliniFact": {
+          "total": 3,
+          "repeat_atom_count": 1
+        }
+      }
+    },
+    "smoke_20": {
+      "total": 20,
+      "repeat_atom_count": 2,
+      "by_dataset": {
+        "BioRED": {
+          "total": 4,
+          "repeat_atom_count": 0
+        },
+        "SciERC": {
+          "total": 4,
+          "repeat_atom_count": 0
+        },
+        "HealthFC": {
+          "total": 4,
+          "repeat_atom_count": 1
+        },
+        "NLI4CT-P": {
+          "total": 4,
+          "repeat_atom_count": 0
+        },
+        "CliniFact": {
+          "total": 4,
+          "repeat_atom_count": 1
+        }
+      }
+    },
+    "eval_250": {
+      "total": 250,
+      "repeat_atom_count": 26,
+      "by_dataset": {
+        "BioRED": {
+          "total": 50,
+          "repeat_atom_count": 11
+        },
+        "SciERC": {
+          "total": 50,
+          "repeat_atom_count": 1
+        },
+        "HealthFC": {
+          "total": 50,
+          "repeat_atom_count": 6
+        },
+        "NLI4CT-P": {
+          "total": 50,
+          "repeat_atom_count": 5
+        },
+        "CliniFact": {
+          "total": 50,
+          "repeat_atom_count": 3
+        }
+      }
+    },
+    "human_100": {
+      "total": 100,
+      "repeat_atom_count": 10,
+      "by_dataset": {
+        "BioRED": {
+          "total": 20,
+          "repeat_atom_count": 4
+        },
+        "SciERC": {
+          "total": 20,
+          "repeat_atom_count": 1
+        },
+        "HealthFC": {
+          "total": 20,
+          "repeat_atom_count": 2
+        },
+        "NLI4CT-P": {
+          "total": 20,
+          "repeat_atom_count": 2
+        },
+        "CliniFact": {
+          "total": 20,
+          "repeat_atom_count": 1
+        }
+      }
+    }
+  },
+  "output_files": {
+    "dev_15.json": {
+      "bytes": 28324,
+      "sha256": "dbb440e3e074526e20632cee16c9738c7408a4fa659ecf694af6d549221b616e"
+    },
+    "dev_15.jsonl": {
+      "bytes": 18218,
+      "sha256": "fb968951a761b032795feda2c8698491e0e4034e2f2915e4cdd9e8049c037217"
+    },
+    "smoke_20.json": {
+      "bytes": 35852,
+      "sha256": "46571af321f5d4970a210657aa0d2f2a04d1bb87191c0319345e4e7b465eaf5a"
+    },
+    "smoke_20.jsonl": {
+      "bytes": 23541,
+      "sha256": "5a75549966e5776919f8cd2b849b5ac98f5b4c5a17fb8434c83c79a42df01f79"
+    },
+    "eval_250.json": {
+      "bytes": 440207,
+      "sha256": "9190147784941352b1c215b908266272549b8c8a6b432d814eda4e4d895653b7"
+    },
+    "eval_250.jsonl": {
+      "bytes": 295917,
+      "sha256": "b55131fd225008d5cb8c64c7e53f8ea66aac89c8b4bdb6a1d942a80cc822840d"
+    },
+    "human_100_ids.json": {
+      "bytes": 26466,
+      "sha256": "1431f6961c84aecf363d2b76b160078ddf2c1b836565ca96dbd46b14b85f70ee"
+    },
+    "human_100_annotator1.csv": {
+      "bytes": 34065,
+      "sha256": "8e87a2c99d71f7e3fecd8e0025dbbbdad325e83e0a79f0994abb388913390eb5"
+    },
+    "human_100_annotator2.csv": {
+      "bytes": 34065,
+      "sha256": "bdff2b4352c4a02f86a80871174b86ae4bb510dc7f17419a2e4ec7563b39d4ed"
+    },
+    "human_100_blind_key.json": {
+      "bytes": 49194,
+      "sha256": "5801a1e6076895b6f8ff0e7c019808164dc010be00f50eebf664d46044736b9a"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+# Local CPU data preparation, verification, plotting, and pytest dependencies
+en-core-web-sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+matplotlib==3.10.9
+numpy==2.4.4
+pandas==3.1.2
+pyarrow==25.0.1
+pytest==9.2.0
+scipy==1.18.1
+spacy==3.8.21

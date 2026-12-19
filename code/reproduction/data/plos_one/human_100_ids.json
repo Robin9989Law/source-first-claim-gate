@@ -1,0 +1,865 @@
+{
+  "split": "human_100",
+  "parent_split": "eval_250",
+  "seed": 202603,
+  "n_items": 100,
+  "summary": {
+    "total": 100,
+    "repeat_atom_count": 10,
+    "by_dataset": {
+      "BioRED": {
+        "total": 20,
+        "repeat_atom_count": 4
+      },
+      "SciERC": {
+        "total": 20,
+        "repeat_atom_count": 1
+      },
+      "HealthFC": {
+        "total": 20,
+        "repeat_atom_count": 2
+      },
+      "NLI4CT-P": {
+        "total": 20,
+        "repeat_atom_count": 2
+      },
+      "CliniFact": {
+        "total": 20,
+        "repeat_atom_count": 1
+      }
+    }
+  },
+  "items": [
+    {
+      "item_id": "BioRED/8eb13be36d4d",
+      "dataset": "BioRED",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "8eb13be36d4da29016c27d44836c770eee2c671beed6b0a48476e3fea519353e"
+    },
+    {
+      "item_id": "BioRED/87d46dbbe91b",
+      "dataset": "BioRED",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "87d46dbbe91ba932204c6297739f60d3a3763d035d4cc9d3ca5be3158ce48645"
+    },
+    {
+      "item_id": "BioRED/26f8e64a8059",
+      "dataset": "BioRED",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "26f8e64a80597d52b19b6fddbf0c8a822ee00ac495e403202f26aff1108611c0"
+    },
+    {
+      "item_id": "BioRED/1788bc310116",
+      "dataset": "BioRED",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 3,
+      "text_sha256": "1788bc31011654c84b7be639687850cf33ae78cd354a4245920f36f8d5884135"
+    },
+    {
+      "item_id": "BioRED/b11f15ff124a",
+      "dataset": "BioRED",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "b11f15ff124ad22b28f2676c7a0668ca62ba3130d43cd2d8ab16af206981b278"
+    },
+    {
+      "item_id": "BioRED/b88f888eab81",
+      "dataset": "BioRED",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 3,
+      "text_sha256": "b88f888eab810b4f72c916370c1fa6ac0f3bf43b6d2bb3219aa6544ca3a7af08"
+    },
+    {
+      "item_id": "BioRED/f15ad1acc4c5",
+      "dataset": "BioRED",
+      "has_repeat_atom": true,
+      "repeat_atoms": [
+        "HAS_AGENT"
+      ],
+      "n_boundaries": 5,
+      "text_sha256": "f15ad1acc4c590faa213fb3717f039e4e4dba40e5f78ba118bc5da8e513d365d"
+    },
+    {
+      "item_id": "BioRED/2d9d680e7a53",
+      "dataset": "BioRED",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "2d9d680e7a53d3ff50831b849eae9b04eb57286e52ea3fc0583ffcda37614bb9"
+    },
+    {
+      "item_id": "BioRED/10a7ea841872",
+      "dataset": "BioRED",
+      "has_repeat_atom": true,
+      "repeat_atoms": [
+        "HAS_AGENT",
+        "HAS_THEME",
+        "TREATS"
+      ],
+      "n_boundaries": 7,
+      "text_sha256": "10a7ea8418721f244876d91b777e9ef3d689096a98348d0e1113720db7c3a323"
+    },
+    {
+      "item_id": "BioRED/7753ba936812",
+      "dataset": "BioRED",
+      "has_repeat_atom": true,
+      "repeat_atoms": [
+        "HAS_AGENT",
+        "HAS_THEME"
+      ],
+      "n_boundaries": 7,
+      "text_sha256": "7753ba936812a1d82103e9ba01521c41f5929dd94efb7a8f4add5becf1c26eaa"
+    },
+    {
+      "item_id": "BioRED/3974f530365b",
+      "dataset": "BioRED",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "3974f530365b88867064b87b734c162d56ea84fbb354b7aa198f3c4727235ee5"
+    },
+    {
+      "item_id": "BioRED/876cd91bc35a",
+      "dataset": "BioRED",
+      "has_repeat_atom": true,
+      "repeat_atoms": [
+        "HAS_AGENT"
+      ],
+      "n_boundaries": 6,
+      "text_sha256": "876cd91bc35a9b1e77bf75e242a05ded910ea69dac1e8ebbed610b5269dca489"
+    },
+    {
+      "item_id": "BioRED/e6f13040bebb",
+      "dataset": "BioRED",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "e6f13040bebb9327d0999e3d175f71175871223010ab811f0fe1bc716a5bceb3"
+    },
+    {
+      "item_id": "BioRED/bef914ab0c63",
+      "dataset": "BioRED",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 5,
+      "text_sha256": "bef914ab0c631533a8e03a0a0f72d68cd602571ed3c6fcd5aedeb6ad6ef49acb"
+    },
+    {
+      "item_id": "BioRED/62e733f308b1",
+      "dataset": "BioRED",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "62e733f308b1c7447afa4ce99ecfd4bdc18e5bfc5f17bc7177ac60bc6a3f19c5"
+    },
+    {
+      "item_id": "BioRED/a3d3dfc523fe",
+      "dataset": "BioRED",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "a3d3dfc523fe54c68bc38b23b531a1061e45db8787f552a56e24ac358f15810f"
+    },
+    {
+      "item_id": "BioRED/22543c1e6625",
+      "dataset": "BioRED",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "22543c1e6625588ed6fb9f34caf4075afb64a39d2264aba5654d515ccce9bafb"
+    },
+    {
+      "item_id": "BioRED/a326e51aeb89",
+      "dataset": "BioRED",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 3,
+      "text_sha256": "a326e51aeb89392e5f3de8d50d167acc9ad728e46354b6f8d725971e7c621077"
+    },
+    {
+      "item_id": "BioRED/d2c162d047ce",
+      "dataset": "BioRED",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "d2c162d047ce9cfef96ad500240e4a27d3a5b326d021b33e596878e7eb1eb2dc"
+    },
+    {
+      "item_id": "BioRED/7163fdf2d3cf",
+      "dataset": "BioRED",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 3,
+      "text_sha256": "7163fdf2d3cf57ee90294b0593a9be15245667ed8021264fdb69b0033e14a003"
+    },
+    {
+      "item_id": "SciERC/1ddca166f52d",
+      "dataset": "SciERC",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "1ddca166f52d377e92c3d9177e672a38c55fe5fee41e8c2b8d4a9821ddf425e4"
+    },
+    {
+      "item_id": "SciERC/914baa90f150",
+      "dataset": "SciERC",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "914baa90f1508f358f9397f338707cef2370325161c09c2a6258fe4aa37e3da5"
+    },
+    {
+      "item_id": "SciERC/d44ec658fe09",
+      "dataset": "SciERC",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 3,
+      "text_sha256": "d44ec658fe09b1335b8faf1ad0c1e7d25d380e5da078ec3f97c48a2ccd307c97"
+    },
+    {
+      "item_id": "SciERC/1af4d96f9ebe",
+      "dataset": "SciERC",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 3,
+      "text_sha256": "1af4d96f9ebebc5dea370720f97dc5b03bee79b54fbd2819f0bb483abae75342"
+    },
+    {
+      "item_id": "SciERC/81198182e49a",
+      "dataset": "SciERC",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 5,
+      "text_sha256": "81198182e49aa1fef4e71cca5fb780cad6ae78cca9c8215886b340cc01d7e5d0"
+    },
+    {
+      "item_id": "SciERC/fcc38dc3e9d7",
+      "dataset": "SciERC",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 3,
+      "text_sha256": "fcc38dc3e9d7db49c85d9f322e4f599d245a33485707b521d3b89e313a67bb9a"
+    },
+    {
+      "item_id": "SciERC/64b62f863b2a",
+      "dataset": "SciERC",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 5,
+      "text_sha256": "64b62f863b2ac27a5b0297623866adb72cfd1bbb347480eb722ae831bb5f9c8d"
+    },
+    {
+      "item_id": "SciERC/95ad6d912150",
+      "dataset": "SciERC",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "95ad6d912150e37a748ec43c68f33f55cd1db90d24d54d981fc43b06ba5c4bdd"
+    },
+    {
+      "item_id": "SciERC/eef615a297ed",
+      "dataset": "SciERC",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 3,
+      "text_sha256": "eef615a297edd5cf79400ea2c807d3eacdc36ea2430ef49c8f1c9e474a0f4b9a"
+    },
+    {
+      "item_id": "SciERC/2457a5556829",
+      "dataset": "SciERC",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "2457a55568294423788997fa9ae86ed7bd1d4b820eab827bcce24298c795da62"
+    },
+    {
+      "item_id": "SciERC/673fa7b92c4f",
+      "dataset": "SciERC",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "673fa7b92c4fa995458c1a402a0c2634b47fbf59f4b5b941888726a0461c3c1b"
+    },
+    {
+      "item_id": "SciERC/9ab6f9d1ce20",
+      "dataset": "SciERC",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "9ab6f9d1ce200e433db4aa08145d76fe607600e929aec50770c83c4b60cb85aa"
+    },
+    {
+      "item_id": "SciERC/c15d348ce206",
+      "dataset": "SciERC",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "c15d348ce2068ec6201331b7c123e77b489dd6fd2ca0e0ea72daaec612834680"
+    },
+    {
+      "item_id": "SciERC/ea461cee59c8",
+      "dataset": "SciERC",
+      "has_repeat_atom": true,
+      "repeat_atoms": [
+        "HAS_AGENT",
+        "HAS_THEME",
+        "STIMULATES"
+      ],
+      "n_boundaries": 7,
+      "text_sha256": "ea461cee59c8ee2f4d887e69ecfe770ca09787f12c6967568dbe1943f3486452"
+    },
+    {
+      "item_id": "SciERC/6e98d192735f",
+      "dataset": "SciERC",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "6e98d192735fc6654f98b148615c39632ba3f47a424c829777c95529fbf1ee04"
+    },
+    {
+      "item_id": "SciERC/b8b2e05f6a87",
+      "dataset": "SciERC",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 3,
+      "text_sha256": "b8b2e05f6a87acca7e984641840deb4dac452c9367c2534e101292e07578324e"
+    },
+    {
+      "item_id": "SciERC/8c37f9f1249b",
+      "dataset": "SciERC",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "8c37f9f1249ba71550c4fd874a21e4eec7dd1aefc0f198ed260977f16b07647b"
+    },
+    {
+      "item_id": "SciERC/c015ff3d9161",
+      "dataset": "SciERC",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "c015ff3d91613c7260211b5de54a0401783a39abe6fc3113dd3dbc4ee3f1d032"
+    },
+    {
+      "item_id": "SciERC/7d5e2a43a0f5",
+      "dataset": "SciERC",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 3,
+      "text_sha256": "7d5e2a43a0f55e4a8ac830cfb6debf644aed457be52c8fbbc3c2a1857329de8a"
+    },
+    {
+      "item_id": "SciERC/26c653fe443f",
+      "dataset": "SciERC",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "26c653fe443f05caed10d0cae6750021ca02287f02d3e9295b265ab8c64f1490"
+    },
+    {
+      "item_id": "HealthFC/a73c543a2e91",
+      "dataset": "HealthFC",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "a73c543a2e916eb28ce2a0de2d4fa1857233688ca17dc7e4c7605b8ba2c7af15"
+    },
+    {
+      "item_id": "HealthFC/089eb1a8c25c",
+      "dataset": "HealthFC",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 3,
+      "text_sha256": "089eb1a8c25c334b61a6c2159f2715d76a746426e0b90471ad5757287ab86cc0"
+    },
+    {
+      "item_id": "HealthFC/f3fbfcbbbd12",
+      "dataset": "HealthFC",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "f3fbfcbbbd12655f040f13e4d7e563a5a740427987a0be119277e99b2fa99521"
+    },
+    {
+      "item_id": "HealthFC/222b47df0c6a",
+      "dataset": "HealthFC",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 3,
+      "text_sha256": "222b47df0c6aaf91b3a4bf6dce25c324aae9c00eee9af5ac5c7528c162228e0b"
+    },
+    {
+      "item_id": "HealthFC/05a847eaf191",
+      "dataset": "HealthFC",
+      "has_repeat_atom": true,
+      "repeat_atoms": [
+        "HAS_AGENT",
+        "HAS_THEME"
+      ],
+      "n_boundaries": 8,
+      "text_sha256": "05a847eaf191fba76ae99d04dc0e522dcbe38af86b7e9da09a2eba25472c8bb9"
+    },
+    {
+      "item_id": "HealthFC/451bad709890",
+      "dataset": "HealthFC",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 3,
+      "text_sha256": "451bad70989018ce143c6c8e1d53647c324d43ddbb1a2447eb01dfea612dd0c0"
+    },
+    {
+      "item_id": "HealthFC/7e7d56c4bf49",
+      "dataset": "HealthFC",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 5,
+      "text_sha256": "7e7d56c4bf49f6f84ba535e286a921826eede585ee005aadbdcb01ae4c8d927f"
+    },
+    {
+      "item_id": "HealthFC/9677f76de82b",
+      "dataset": "HealthFC",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 3,
+      "text_sha256": "9677f76de82b422b378674c4f22e7c3d8ee9e4f02a60f715001af7b956233844"
+    },
+    {
+      "item_id": "HealthFC/9bbb518a06aa",
+      "dataset": "HealthFC",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "9bbb518a06aa9a6581e312d57291ba4a4cbad8a19c2c44af3b80d7621a253ccb"
+    },
+    {
+      "item_id": "HealthFC/58aa0df30a50",
+      "dataset": "HealthFC",
+      "has_repeat_atom": true,
+      "repeat_atoms": [
+        "AFFECTS",
+        "HAS_AGENT",
+        "HAS_THEME"
+      ],
+      "n_boundaries": 8,
+      "text_sha256": "58aa0df30a5003add00c51e8fa66a8f4c06cce0e138d3c86cfb2e1f0b681ae60"
+    },
+    {
+      "item_id": "HealthFC/35e1b7fe68da",
+      "dataset": "HealthFC",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 5,
+      "text_sha256": "35e1b7fe68da062c2923c7baa3d379e83767a786b6e47de7b30948663367e5b3"
+    },
+    {
+      "item_id": "HealthFC/05b9d476b952",
+      "dataset": "HealthFC",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 3,
+      "text_sha256": "05b9d476b9526dccac15d2456de3955572be87113330a665b33308300bfacbac"
+    },
+    {
+      "item_id": "HealthFC/8ec0ef1327f3",
+      "dataset": "HealthFC",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "8ec0ef1327f347dfaf7f0bb0e8350ab20fbdcca65acc0418f7912e89d87b486a"
+    },
+    {
+      "item_id": "HealthFC/bb4396941e0d",
+      "dataset": "HealthFC",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 5,
+      "text_sha256": "bb4396941e0dc24d19d5230cc5f841b846e2410424ac993fb952b99a4f549abc"
+    },
+    {
+      "item_id": "HealthFC/87ec538fc7b3",
+      "dataset": "HealthFC",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "87ec538fc7b301d69964603b99531bcefb2eeaab9a054b1e877a228487848751"
+    },
+    {
+      "item_id": "HealthFC/660a7c318d80",
+      "dataset": "HealthFC",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 3,
+      "text_sha256": "660a7c318d805aa2058d60cc6f15c7f5f29d973787fa96dd013a3c4a21633bec"
+    },
+    {
+      "item_id": "HealthFC/9c7dd4112bdb",
+      "dataset": "HealthFC",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 3,
+      "text_sha256": "9c7dd4112bdb9161d2d45b5c67b795c80763c48190aeb685b763613597622c69"
+    },
+    {
+      "item_id": "HealthFC/2e42f8ec4cbc",
+      "dataset": "HealthFC",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "2e42f8ec4cbcc93cc26298446a2d0153e56488ca7e6a2d74d285054426427a09"
+    },
+    {
+      "item_id": "HealthFC/e1785dc706d9",
+      "dataset": "HealthFC",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 3,
+      "text_sha256": "e1785dc706d9b6ac38a4deff36332d79330dfa6bb5404922358e77ca647bf087"
+    },
+    {
+      "item_id": "HealthFC/7e65ed89f66b",
+      "dataset": "HealthFC",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 3,
+      "text_sha256": "7e65ed89f66b6ddc28a9dec7d86b361f236c31771b4146a2ba129500f8c251e7"
+    },
+    {
+      "item_id": "NLI4CT-P/ac9388b7b4f1",
+      "dataset": "NLI4CT-P",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "ac9388b7b4f1c5935958589d89c626530ae7eb7710219e55b682032addb54193"
+    },
+    {
+      "item_id": "NLI4CT-P/3635b563e0f4",
+      "dataset": "NLI4CT-P",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 5,
+      "text_sha256": "3635b563e0f492c46491803196e63e30b7ff088fb8142bb23cba8ee5c2f24c4b"
+    },
+    {
+      "item_id": "NLI4CT-P/e6f23f4ea3b9",
+      "dataset": "NLI4CT-P",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "e6f23f4ea3b99cc5426d7eae1846c57d6eebe0e49a15da187841a3c4c9e0a28b"
+    },
+    {
+      "item_id": "NLI4CT-P/4bbb4241bfc1",
+      "dataset": "NLI4CT-P",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 3,
+      "text_sha256": "4bbb4241bfc1b6df1e144b18876396961f6b01a776b138b274002af5b479ddb5"
+    },
+    {
+      "item_id": "NLI4CT-P/509f1e69b611",
+      "dataset": "NLI4CT-P",
+      "has_repeat_atom": true,
+      "repeat_atoms": [
+        "AFFECTS",
+        "HAS_AGENT"
+      ],
+      "n_boundaries": 6,
+      "text_sha256": "509f1e69b61128e51e2baff3fa937790e9c8eec450f27c738eb292442345749c"
+    },
+    {
+      "item_id": "NLI4CT-P/ac7181fe0f8f",
+      "dataset": "NLI4CT-P",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 3,
+      "text_sha256": "ac7181fe0f8f1058b0e05ee4610bdc2a03925a2df89622a7046c0547ae614270"
+    },
+    {
+      "item_id": "NLI4CT-P/7188166b1c42",
+      "dataset": "NLI4CT-P",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "7188166b1c42e781779043992ddf01bbea40dac9ad3f5b52909961b9c931ab04"
+    },
+    {
+      "item_id": "NLI4CT-P/278b9556bf30",
+      "dataset": "NLI4CT-P",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 3,
+      "text_sha256": "278b9556bf30a284db0c5f9f30cf92ea49835f7e373106ff26b11418c14180fd"
+    },
+    {
+      "item_id": "NLI4CT-P/ecc29e0d82a6",
+      "dataset": "NLI4CT-P",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "ecc29e0d82a6cb890db1d3796fa03a2cdc59244e36f6c10ae331304e85895081"
+    },
+    {
+      "item_id": "NLI4CT-P/be59afb155f7",
+      "dataset": "NLI4CT-P",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "be59afb155f797e42c53024973a1b5c5ac4c05cf3d9e1cb157fcc7799f0f5629"
+    },
+    {
+      "item_id": "NLI4CT-P/4ef01b01394f",
+      "dataset": "NLI4CT-P",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 3,
+      "text_sha256": "4ef01b01394fc47dfe3cbc5473b0545c1bf8c985390c11cc66b43e007ea1a6a5"
+    },
+    {
+      "item_id": "NLI4CT-P/245d91703fd7",
+      "dataset": "NLI4CT-P",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "245d91703fd70e6f14eb7e13493ad13fd1e5de43a4cdb7d3ef625b741a5ede6c"
+    },
+    {
+      "item_id": "NLI4CT-P/4b4db3f133ad",
+      "dataset": "NLI4CT-P",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "4b4db3f133ada1e4bf97ef5e3d01e44be3859dbf6061357628686ee30fd8986c"
+    },
+    {
+      "item_id": "NLI4CT-P/925581be678b",
+      "dataset": "NLI4CT-P",
+      "has_repeat_atom": true,
+      "repeat_atoms": [
+        "HAS_AGENT",
+        "TREATS"
+      ],
+      "n_boundaries": 8,
+      "text_sha256": "925581be678b8bd6eebef39238502d3bfed5e0c10efe3b660bd1cbd84b63cc71"
+    },
+    {
+      "item_id": "NLI4CT-P/ce2ce2d51356",
+      "dataset": "NLI4CT-P",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 3,
+      "text_sha256": "ce2ce2d513561224bc7648295c74d98751bc9a0c9f49727b326c641d786e63a6"
+    },
+    {
+      "item_id": "NLI4CT-P/2814220d9c70",
+      "dataset": "NLI4CT-P",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 3,
+      "text_sha256": "2814220d9c70704fec42c6080f5dc5a189336b7ccd9541ae0069ef5e2c91d8fc"
+    },
+    {
+      "item_id": "NLI4CT-P/a941019da73c",
+      "dataset": "NLI4CT-P",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "a941019da73cea8a4ea2fdd68c1ba820470fdea2c3b8542076a8a24c3dee7810"
+    },
+    {
+      "item_id": "NLI4CT-P/14f624a0fdb1",
+      "dataset": "NLI4CT-P",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "14f624a0fdb1a9f95b6a6d9f181214161af6921aa3f8ba5f539adfd6792884c3"
+    },
+    {
+      "item_id": "NLI4CT-P/0680ffb27810",
+      "dataset": "NLI4CT-P",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "0680ffb27810a41fcc2ffcba8aefff814f5e2a941fcc1a30bcf2e41d2750ab81"
+    },
+    {
+      "item_id": "NLI4CT-P/debf4e1e6ddd",
+      "dataset": "NLI4CT-P",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 5,
+      "text_sha256": "debf4e1e6dddd1280cdd79fa0b3e5d62a341b9e5325dd36ad9d8724f20efd578"
+    },
+    {
+      "item_id": "CliniFact/aacd2e658a02",
+      "dataset": "CliniFact",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "aacd2e658a022535513aad85fbb69930bd4c6a2d74bcb3f048c53b330b602951"
+    },
+    {
+      "item_id": "CliniFact/86e541e37ab7",
+      "dataset": "CliniFact",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "86e541e37ab71f833123453885500e615ac53dc0d8ea78762e1dde647bb32f15"
+    },
+    {
+      "item_id": "CliniFact/61ddf0f034b4",
+      "dataset": "CliniFact",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "61ddf0f034b47662b64a81068259643742d057940c02ff43351c61f1937200d0"
+    },
+    {
+      "item_id": "CliniFact/28afda01bf6d",
+      "dataset": "CliniFact",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 3,
+      "text_sha256": "28afda01bf6df42747b2a544dc75333572c3c7005013564ac2a5e06fb46ec738"
+    },
+    {
+      "item_id": "CliniFact/dc2eda7dadf1",
+      "dataset": "CliniFact",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 3,
+      "text_sha256": "dc2eda7dadf1474c1ec12ac85a921c08a8c52a7d8d0b0f3b5170b72cd3dca041"
+    },
+    {
+      "item_id": "CliniFact/6569b3ff3da8",
+      "dataset": "CliniFact",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "6569b3ff3da8bc21e2de5b705f10fb3a0b0644f51fabd85e7e9901f33380bfbe"
+    },
+    {
+      "item_id": "CliniFact/a1ae53f0698e",
+      "dataset": "CliniFact",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "a1ae53f0698e22771f03a1d588178b793fcd495b191eeb4ef329bc27809a13da"
+    },
+    {
+      "item_id": "CliniFact/5aea69549a0f",
+      "dataset": "CliniFact",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "5aea69549a0f20059d372dd9aeec8979b41116c794d04ce6f2ef0c7c82522eee"
+    },
+    {
+      "item_id": "CliniFact/db872c83e616",
+      "dataset": "CliniFact",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "db872c83e616b50e868eb6cff5d6d14f9a4c7040710abe5414c82211402528c6"
+    },
+    {
+      "item_id": "CliniFact/aec38c634933",
+      "dataset": "CliniFact",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "aec38c634933b2882db38c358822f3a0bee604a5ce506cb5e488cc9aaeac1442"
+    },
+    {
+      "item_id": "CliniFact/e12d06e49be7",
+      "dataset": "CliniFact",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "e12d06e49be749fc90c4109f9a08a853c7b88400ba537aec65437b7d8857eb2b"
+    },
+    {
+      "item_id": "CliniFact/23ad8b678977",
+      "dataset": "CliniFact",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "23ad8b678977ff07bb2c4cfc10dfd2dec065f7ea094fc27e47302f83403a6860"
+    },
+    {
+      "item_id": "CliniFact/3182bcc36dfd",
+      "dataset": "CliniFact",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "3182bcc36dfd015cf9779577814d3300e2c36cf5c44f6f92ae26c95c67f24d84"
+    },
+    {
+      "item_id": "CliniFact/d9eeb3e75b4d",
+      "dataset": "CliniFact",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 3,
+      "text_sha256": "d9eeb3e75b4d8a87d118bcef9b0d8515345e5564b50649b5f6005b73309440d3"
+    },
+    {
+      "item_id": "CliniFact/2e12640ce14f",
+      "dataset": "CliniFact",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 5,
+      "text_sha256": "2e12640ce14fee36f406d8052795a6ea3900a3aba95eada095f741c84862b55e"
+    },
+    {
+      "item_id": "CliniFact/83915a338c34",
+      "dataset": "CliniFact",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "83915a338c340253aba9641d637348f4ed8c7f9b91a01f0b544fa59615b4f3e0"
+    },
+    {
+      "item_id": "CliniFact/c4934e14db0c",
+      "dataset": "CliniFact",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "c4934e14db0c4486040f16bed509e9ec2e210f870cc984bb2d047dc37c92c830"
+    },
+    {
+      "item_id": "CliniFact/9afc2cc2fc55",
+      "dataset": "CliniFact",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "9afc2cc2fc551ffe384cf8bbb1e4059947d2ca91ae2b7c6b2a7d51e7b7756582"
+    },
+    {
+      "item_id": "CliniFact/dde4264587a5",
+      "dataset": "CliniFact",
+      "has_repeat_atom": true,
+      "repeat_atoms": [
+        "HAS_AGENT",
+        "HAS_THEME"
+      ],
+      "n_boundaries": 7,
+      "text_sha256": "dde4264587a5517b4e0fe917fabddd69610e705765882de06aece2cbaadcf353"
+    },
+    {
+      "item_id": "CliniFact/0aca80d96e94",
+      "dataset": "CliniFact",
+      "has_repeat_atom": false,
+      "repeat_atoms": [],
+      "n_boundaries": 4,
+      "text_sha256": "0aca80d96e945077b8ebff56a4a760e794f53d1cbd4100d2221cf1c139c58e84"
+    }
+  ]
+}
